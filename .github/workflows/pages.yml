@@ -19,6 +19,22 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      - name: Generate sitemap
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from xml.etree.ElementTree import Element, SubElement, ElementTree
+          base = 'https://history-in-the-making.github.io/blog-test-01/'
+          root = Element('urlset', xmlns='http://www.sitemaps.org/schemas/sitemap/0.9')
+          for p in sorted(Path('.').rglob('*.html')):
+              if any(part.startswith('.') for part in p.parts):
+                  continue
+              path = p.as_posix()
+              if path.endswith('index.html'):
+                  path = path[:-10]
+              SubElement(SubElement(root, 'url'), 'loc').text = base + path
+          ElementTree(root).write('sitemap.xml', encoding='utf-8', xml_declaration=True)
+          PY
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .
