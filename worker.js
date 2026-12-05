@@ -11,7 +11,7 @@ const sig=await crypto.subtle.sign("RSASSA-PKCS1-v1_5",key,enc.encode(jwt));
 const token=await fetch("https://oauth2.googleapis.com/token",{method:"POST",body:new URLSearchParams({grant_type:"urn:ietf:params:oauth:grant-type:jwt-bearer",assertion:jwt+"."+b64(sig)})});
 if(!token.ok)return {error:"OAuth failed",status:token.status};
 const t=await token.json();
-const report=await fetch("https://analyticsdata.googleapis.com/v1beta/properties/"+encodeURIComponent(env.GA4_PROPERTY_ID)+":runRealtimeReport",{method:"POST",headers:{Authorization:"Bearer "+t.access_token,"Content-Type":"application/json"},body:JSON.stringify({metrics:[{name:"activeUsers"},{name:"screenPageViews"}]})});
+const report=await fetch("https://analyticsdata.googleapis.com/v1beta/properties/"+encodeURIComponent(env.GA4_PROPERTY_ID || "567397577")+":runRealtimeReport",{method:"POST",headers:{Authorization:"Bearer "+t.access_token,"Content-Type":"application/json"},body:JSON.stringify({metrics:[{name:"activeUsers"},{name:"screenPageViews"}]})});
 if(!report.ok)return {error:"Analytics API failed",status:report.status,details:(await report.text()).slice(0,1500)};
 const d=await report.json();return {activeUsers:Number(d.rows?.[0]?.metricValues?.[0]?.value||0),views:Number(d.rows?.[0]?.metricValues?.[1]?.value||0),windowMinutes:30,checkedAt:new Date().toISOString()};
 }
