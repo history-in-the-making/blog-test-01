@@ -8,9 +8,9 @@ const key=await crypto.subtle.importKey("pkcs8",Uint8Array.from(atob(pem),x=>x.c
 const sig=await crypto.subtle.sign("RSASSA-PKCS1-v1_5",key,enc.encode(jwt));
 const tr=await fetch("https://oauth2.googleapis.com/token",{method:"POST",body:new URLSearchParams({grant_type:"urn:ietf:params:oauth:grant-type:jwt-bearer",assertion:jwt+"."+b64(sig)})});
 if(!tr.ok)return {error:"OAuth failed",status:tr.status};const tok=await tr.json();
-const rr=await fetch("https://analyticsdata.googleapis.com/v1beta/properties/"+encodeURIComponent(env.GA4_PROPERTY_ID||"567397577")+":runRealtimeReport",{method:"POST",headers:{Authorization:"Bearer "+tok.access_token,"Content-Type":"application/json"},body:JSON.stringify({dimensions:[{name:"pagePath"}],metrics:[{name:"activeUsers"},{name:"screenPageViews"}],limit:"100"})});
+const rr=await fetch("https://analyticsdata.googleapis.com/v1beta/properties/"+encodeURIComponent(env.GA4_PROPERTY_ID||"567397577")+":runRealtimeReport",{method:"POST",headers:{Authorization:"Bearer "+tok.access_token,"Content-Type":"application/json"},body:JSON.stringify({dimensions:[{name:"unifiedScreenName"}],metrics:[{name:"activeUsers"},{name:"screenPageViews"}],limit:"100"})});
 if(!rr.ok)return {error:"Analytics API failed",status:rr.status,details:(await rr.text()).slice(0,1500)};
-const d=await rr.json();return {windowMinutes:30,rows:(d.rows||[]).map(x=>({pagePath:x.dimensionValues[0].value,site:(p=>p.includes("/trend-ja/")?"急上昇速報・日本版":p.includes("/trend-en/")?"急上昇速報・米国版":p.includes("/hololive/")?"ホロライブニュース":p.includes("/nijisanji/")?"にじさんじニュース":"ネット文化史")(x.dimensionValues[0].value),activeUsers:Number(x.metricValues[0].value),views:Number(x.metricValues[1].value)})),note:"Grouped by data stream and page title; not guaranteed to distinguish sites.",checkedAt:new Date().toISOString()};
+const d=await rr.json();return {windowMinutes:30,rows:(d.rows||[]).map(x=>({pageTitle:x.dimensionValues[0].value,activeUsers:Number(x.metricValues[0].value),views:Number(x.metricValues[1].value)})),note:"Grouped by data stream and page title; not guaranteed to distinguish sites.",checkedAt:new Date().toISOString()};
 }
 async function realtime(env){
 const c=JSON.parse(env.GA4_CREDENTIALS);
