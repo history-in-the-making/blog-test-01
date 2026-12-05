@@ -1,5 +1,12 @@
 {
   "name": "blog-comments",
   "main": "worker.js",
-  "compatibility_date": "2026-12-05"
+  "compatibility_date": "2026-12-05",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "blog-comments",
+      "database_id": "e1cd6f13-e147-44b6-9867-f352f0ae27bf"
+    }
+  ]
 }
