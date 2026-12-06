@@ -33,7 +33,7 @@ jobs:
                   with urllib.request.urlopen('https://blog-comments.catjunk49894989.workers.dev/?'+urllib.parse.urlencode({'page':path}),timeout=20) as r:
                       data=json.load(r)
                   if not isinstance(data,list): raise ValueError('Invalid response')
-                  return {'path':path,'count':len(data),'capped':len(data)==100}
+                  return {'path':path,'count':len(data),'capped':len(data)==100,'comments':[{'id':c.get('id'),'body':c.get('body'),'created_at':c.get('created_at')} for c in data]}
               except Exception as e:
                   return {'path':path,'error':str(e)}
           with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
