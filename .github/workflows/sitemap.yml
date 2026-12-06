@@ -1,0 +1,61 @@
+name: Refresh sitemap
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**/index.html'
+      - 'index.html'
+      - '**/posts/*.html'
+      - 'posts/*.html'
+      - '.github/workflows/sitemap.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: sitemap-main
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Generate and commit sitemap
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            python3 - <<'PY'
+          from pathlib import Path
+          from html.parser import HTMLParser
+          import xml.etree.ElementTree as ET
+          root = 'https://history-in-the-making.github.io/blog-test-01/'
+          urls = set()
+          class Links(HTMLParser):
+              def __init__(self, directory):
+                  super().__init__()
+                  self.directory = directory
+              def handle_starttag(self, tag, attrs):
+                  href = dict(attrs).get('href', '')
+                  if tag == 'a' and href.startswith('posts/') and href.endswith('.html') and Path(self.directory + href).is_file():
+                      urls.add(root + self.directory + href)
+          for directory in ('', 'hololive/', 'nijisanji/', 'trend-ja/', 'trend-en/'):
+              p = Path(directory + 'index.html')
+              if p.is_file():
+                  urls.add(root + directory)
+                  Links(directory).feed(p.read_text(encoding='utf-8'))
+          doc = ET.Element('urlset', xmlns='http://www.sitemaps.org/schemas/sitemap/0.9')
+          for url in sorted(urls):
+              ET.SubElement(ET.SubElement(doc, 'url'), 'loc').text = url
+          ET.indent(doc)
+          ET.ElementTree(doc).write('sitemap.xml', encoding='utf-8', xml_declaration=True)
+          PY
+            git add sitemap.xml
+            git diff --cached --quiet && exit 0
+            git commit -m "Refresh article sitemap"
+            git push origin HEAD:main && exit 0
+          done
+          exit 1
