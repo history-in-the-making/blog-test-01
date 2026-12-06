@@ -1,0 +1,48 @@
+{
+  "startDate": "2026-12-01",
+  "endDate": "today",
+  "rows": [
+    {
+      "path": "/blog-test-01/",
+      "users": 2,
+      "views": 6
+    },
+    {
+      "path": "/blog-test-01/hololive/",
+      "users": 1,
+      "views": 2
+    },
+    {
+      "path": "/blog-test-01/hololive/posts/2026-12-04-rift-music-pack-2.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/nijisanji/",
+      "users": 1,
+      "views": 3
+    },
+    {
+      "path": "/blog-test-01/nijisanji/posts/2026-12-04-winterdate.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/nijisanji/posts/2026-12-05-inami-behavior.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-en/",
+      "users": 1,
+      "views": 3
+    },
+    {
+      "path": "/blog-test-01/trend-ja/",
+      "users": 1,
+      "views": 2
+    }
+  ],
+  "note": "Users per page are not additive",
+  "checkedAt": "2026-12-06T23:00:02.733Z"
+}
