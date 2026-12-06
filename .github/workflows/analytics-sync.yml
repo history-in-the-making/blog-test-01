@@ -22,11 +22,30 @@ jobs:
           curl --fail --retry 3 --max-time 30 'https://blog-comments.catjunk49894989.workers.dev/analytics/cumulative' -o /tmp/analytics.json
           jq -e '(.rows | type == "array") and (.checkedAt | type == "string")' /tmp/analytics.json
           jq . /tmp/analytics.json > analytics/cumulative.json
+      - name: Collect article comment counts
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request, urllib.parse, xml.etree.ElementTree as ET, concurrent.futures, datetime
+          urls=[e.text for e in ET.parse('sitemap.xml').getroot().iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc') if '/posts/' in e.text]
+          def check(url):
+              path=urllib.parse.urlsplit(url).path
+              try:
+                  with urllib.request.urlopen('https://blog-comments.catjunk49894989.workers.dev/?'+urllib.parse.urlencode({'page':path}),timeout=20) as r:
+                      data=json.load(r)
+                  if not isinstance(data,list): raise ValueError('Invalid response')
+                  return {'path':path,'count':len(data),'capped':len(data)==100}
+              except Exception as e:
+                  return {'path':path,'error':str(e)}
+          with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+              rows=list(pool.map(check,urls))
+          with open('analytics/comments.json','w') as f:
+              json.dump({'checkedAt':datetime.datetime.now(datetime.timezone.utc).isoformat(),'rows':rows},f,ensure_ascii=False)
+          PY
       - name: Save snapshot
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add analytics/cumulative.json
+          git add analytics/cumulative.json analytics/comments.json
           git diff --cached --quiet && exit 0
           git commit -m 'Update cumulative analytics'
           git pull --rebase
