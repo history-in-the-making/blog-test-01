@@ -1,0 +1,20 @@
+name: Realtime analytics bridge
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/analytics-realtime.yml'
+  schedule:
+    - cron: '*/5 * * * *'
+permissions:
+  contents: read
+jobs:
+  analytics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Fetch aggregate realtime analytics
+        run: |
+          curl --fail-with-body --retry 2 --max-time 30 -sS https://blog-comments.catjunk49894989.workers.dev/analytics/realtime/pages | tee /tmp/pages.json
+          jq -e '.rows | type == "array"' /tmp/pages.json
+          curl --fail-with-body --retry 2 --max-time 30 -sS https://blog-comments.catjunk49894989.workers.dev/analytics/realtime
