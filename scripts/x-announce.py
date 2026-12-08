@@ -6,6 +6,17 @@ def request(url, data, auth, form=False):
     req=urllib.request.Request(url, data=body, headers={'Authorization':auth,'Content-Type':'application/x-www-form-urlencoded' if form else 'application/json'})
     with urllib.request.urlopen(req,timeout=30) as response:
         return json.load(response)
+def caption(key,title):
+    source=Path(key).read_text()
+    custom=re.search(r'<meta\s+name="x-post"\s+content="([^"]*)"',source)
+    if custom: return html.unescape(custom.group(1))[:110]
+    paragraphs=re.findall(r'<p(?:\s[^>]*)?>(.*?)</p>',source,re.S)
+    for p in paragraphs:
+        p=html.unescape(re.sub('<[^>]+>','',p)).strip()
+        if len(p)>35:
+            sentence=re.split(r'(?<=。)|(?<=！)|(?<=？)',p)[0]
+            if len(sentence)<=100: return sentence
+    return title[:110]
 def main():
     for key in ('X_CLIENT_ID','X_CLIENT_SECRET','X_REFRESH_TOKEN','GH_TOKEN'):
         if not os.environ.get(key): raise SystemExit('Missing configuration: '+key)
@@ -31,7 +42,7 @@ def main():
         subprocess.run(['gh','secret','set','X_REFRESH_TOKEN','--repo','history-in-the-making/blog-test-01'],input=refresh,text=True,check=True,stdout=subprocess.DEVNULL)
     for key,title in candidates[:4]:
         url='https://history-in-the-making.github.io/blog-test-01/'+key
-        request('https://api.x.com/2/tweets',{'text':title[:110]+'\n'+url},'Bearer '+token['access_token'])
+        request('https://api.x.com/2/tweets',{'text':caption(key,title)+'\n'+url},'Bearer '+token['access_token'])
         seen.add(key)
         save(state,seen)
 def save(state,seen):
