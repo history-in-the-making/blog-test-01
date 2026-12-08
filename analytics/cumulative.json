@@ -48,11 +48,16 @@
       "views": 2
     },
     {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-05-1115-line-yahoo.html",
+      "users": 1,
+      "views": 1
+    },
+    {
       "path": "/blog-test-01/trend-ja/posts/2026-12-08-2051-jun-maeda.html",
       "users": 1,
       "views": 1
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-08T17:51:41.598Z"
+  "checkedAt": "2026-12-08T18:53:47.440Z"
 }
