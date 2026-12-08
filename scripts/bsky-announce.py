@@ -17,13 +17,7 @@ def caption(key,title):
                 for a,b in [('している','してる'),('されている','されてる'),('という','って'),('。','\n'),('、',' ')]:
                     value=value.replace(a,b)
             return value.strip()[:110]
-    # Older articles: use the topic, not formal article prose.
-    topic=title.strip().rstrip('。！!？?')
-    if en:
-        return ('This caught my eye today — '+topic)[:110]
-    topic=re.sub(r'[、。]', ' ',topic)
-    topic=topic.replace('している','してる').replace('という','って')
-    return ('今日これ気になった\n'+topic)[:110]
+    return None
 def main():
     handle=os.environ.get('BSKY_HANDLE')
     password=os.environ.get('BSKY_APP_PASSWORD')
@@ -39,6 +33,7 @@ def main():
             key=str(Path(site,path))
             if key not in seen and key not in {k for k,t in candidates} and Path(key).is_file():
                 candidates.append((key,html.unescape(re.sub('<[^>]+>','',title)).strip()))
+    candidates=[(key,title) for key,title in candidates if caption(key,title)]
     if not candidates: return
     session=request('https://bsky.social/xrpc/com.atproto.server.createSession',{'identifier':handle,'password':password},'')
     host=next((v['serviceEndpoint'] for v in session.get('didDoc',{}).get('service',[]) if v.get('id')=='#atproto_pds'),'https://bsky.social')
