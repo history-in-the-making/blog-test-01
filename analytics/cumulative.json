@@ -18,6 +18,11 @@
       "views": 1
     },
     {
+      "path": "/blog-test-01/hololive/posts/2026-12-08-mio-wolfmare.html",
+      "users": 1,
+      "views": 1
+    },
+    {
       "path": "/blog-test-01/nijisanji/",
       "users": 1,
       "views": 3
@@ -53,11 +58,21 @@
       "views": 1
     },
     {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-08-1315-nakai.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-08-1915-wakaba.html",
+      "users": 1,
+      "views": 1
+    },
+    {
       "path": "/blog-test-01/trend-ja/posts/2026-12-08-2051-jun-maeda.html",
       "users": 1,
       "views": 1
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-08T18:53:47.440Z"
+  "checkedAt": "2026-12-08T20:00:22.038Z"
 }
