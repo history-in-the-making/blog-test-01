@@ -23,11 +23,11 @@ def main():
     state=Path('analytics/x-announced.json')
     seen=set(json.loads(state.read_text()) if state.exists() else [])
     candidates=[]
-    for site in ('trend-ja','trend-en','hololive','nijisanji'):
+    for site in ('trend-ja','trend-en','hololive','nijisanji',''):
         page=Path(site,'index.html').read_text()
         for path,title in re.findall(r'<a\s+href="(posts/[^"]+\.html)"[^>]*>(.*?)</a>',page,re.S):
-            key=site+'/'+path
-            if key not in seen:
+            key=str(Path(site,path))
+            if key not in seen and key not in {k for k,t in candidates}:
                 candidates.append((key,html.unescape(re.sub('<[^>]+>','',title)).strip()))
     if not state.exists():
         # Establish a baseline rather than posting the entire archive.
