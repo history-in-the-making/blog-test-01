@@ -8,15 +8,22 @@ def request(url, data, auth, form=False):
         return json.load(response)
 def caption(key,title):
     source=Path(key).read_text()
-    custom=re.search(r'<meta\s+name="x-post"\s+content="([^"]*)"',source)
-    if custom: return html.unescape(custom.group(1))[:110]
-    paragraphs=re.findall(r'<p(?:\s[^>]*)?>(.*?)</p>',source,re.S)
-    for p in paragraphs:
-        p=html.unescape(re.sub('<[^>]+>','',p)).strip()
-        if len(p)>35:
-            sentence=re.split(r'(?<=。)|(?<=！)|(?<=？)',p)[0]
-            if len(sentence)<=100: return sentence
-    return title[:110]
+    custom=re.search(r'<meta\s+name=["\']x-post["\']\s+content="([^"]*)"',source,re.I)
+    en=key.startswith('trend-en/')
+    if custom:
+        value=html.unescape(custom.group(1)).strip()
+        if value:
+            if not en:
+                for a,b in [('している','してる'),('されている','されてる'),('という','って'),('。','\n'),('、',' ')]:
+                    value=value.replace(a,b)
+            return value.strip()[:110]
+    # Older articles: use the topic, not formal article prose.
+    topic=title.strip().rstrip('。！!？?')
+    if en:
+        return ('This caught my eye today — '+topic)[:110]
+    topic=re.sub(r'[、。]', ' ',topic)
+    topic=topic.replace('している','してる').replace('という','って')
+    return ('今日これ気になった\n'+topic)[:110]
 def main():
     handle=os.environ.get('BSKY_HANDLE')
     password=os.environ.get('BSKY_APP_PASSWORD')
