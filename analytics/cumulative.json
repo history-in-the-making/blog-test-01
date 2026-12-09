@@ -38,6 +38,11 @@
       "views": 1
     },
     {
+      "path": "/blog-test-01/posts/2026-12-09-sound-mad.html",
+      "users": 1,
+      "views": 1
+    },
+    {
       "path": "/blog-test-01/trend-en/",
       "users": 1,
       "views": 3
@@ -84,5 +89,5 @@
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-09T12:16:55.341Z"
+  "checkedAt": "2026-12-09T14:20:54.491Z"
 }
