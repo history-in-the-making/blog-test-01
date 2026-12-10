@@ -18,6 +18,41 @@ def caption(key,title):
                     value=value.replace(a,b)
             return value.strip()[:110]
     return None
+def thumbnail(key,title):
+    from PIL import Image, ImageDraw, ImageFont
+    import io, glob
+    site=key.split('/')[0]
+    label,color={'hololive':('HOLOLIVE NEWS','#087e99'),'nijisanji':('NIJISANJI NEWS','#6544a5'),'trend-ja':('急上昇速報','#a83249'),'trend-en':('TREND NEWS','#245e99')}.get(site,('ネット文化史','#386b4d'))
+    fonts=glob.glob('/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc')
+    font=fonts[0] if fonts else '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
+    im=Image.new('RGB',(1200,630),'#101827')
+    d=ImageDraw.Draw(im)
+    d.rectangle((0,0,1200,16),fill=color)
+    d.rounded_rectangle((64,60,1136,145),radius=16,fill=color)
+    d.text((90,78),label,font=ImageFont.truetype(font,42),fill='white')
+    ft=ImageFont.truetype(font,55)
+    lines=[]
+    line=''
+    for ch in title:
+        if d.textlength(line+ch,font=ft)>1040:
+            lines.append(line)
+            line=ch
+        else:
+            line+=ch
+    if line: lines.append(line)
+    if len(lines)>5: lines=lines[:5]; lines[-1]=lines[-1][:-2]+'…'
+    for i,line in enumerate(lines):
+        d.text((80,185+i*73),line,font=ft,fill='white')
+    d.text((80,570),'みお＠トレ速',font=ImageFont.truetype(font,26),fill='#aebbd0')
+    buf=io.BytesIO()
+    im.save(buf,format='JPEG',quality=85,optimize=True)
+    return buf.getvalue()
+def upload_thumbnail(host,session,key,title):
+    data=thumbnail(key,title)
+    req=urllib.request.Request(host+'/xrpc/com.atproto.repo.uploadBlob',data=data,headers={'Authorization':'Bearer '+session['accessJwt'],'Content-Type':'image/jpeg'})
+    with urllib.request.urlopen(req,timeout=30) as response:
+        blob=json.load(response)['blob']
+    return {'$type':'app.bsky.embed.images','images':[{'image':blob,'alt':title[:900],'aspectRatio':{'width':1200,'height':630}}]}
 def main():
     handle=os.environ.get('BSKY_HANDLE')
     password=os.environ.get('BSKY_APP_PASSWORD')
@@ -43,6 +78,10 @@ def main():
         tags={'hololive':['ホロライブ'],'nijisanji':['にじさんじ'],'trend-ja':['ニュース'],'trend-en':['News']}.get(key.split('/')[0],['ネット文化'])
         prefix=caption(key,title)[:max(0,299-len(url))]+'\n'
         record={'$type':'app.bsky.feed.post','text':prefix+url,'createdAt':datetime.now(timezone.utc).isoformat(),'langs':['en' if key.startswith('trend-en/') else 'ja'],'tags':tags,'facets':[{'index':{'byteStart':len(prefix.encode()),'byteEnd':len((prefix+url).encode())},'features':[{'$type':'app.bsky.richtext.facet#link','uri':url}]}]}
+        try:
+            record['embed']=upload_thumbnail(host,session,key,title)
+        except Exception as exc:
+            print('Thumbnail unavailable; posting text:',type(exc).__name__)
         request(host+'/xrpc/com.atproto.repo.createRecord',{'repo':session['did'],'collection':'app.bsky.feed.post','record':record},'Bearer '+session['accessJwt'])
         seen.add(key)
         save(state,seen)
