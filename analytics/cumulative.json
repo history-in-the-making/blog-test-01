@@ -86,8 +86,13 @@
       "path": "/blog-test-01/trend-ja/posts/2026-12-09-0815-sukiya.html",
       "users": 1,
       "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-10-1210-mt09.html",
+      "users": 1,
+      "views": 1
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-10T20:57:20.540Z"
+  "checkedAt": "2026-12-10T22:17:46.145Z"
 }
