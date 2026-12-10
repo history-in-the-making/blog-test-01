@@ -53,6 +53,11 @@
       "views": 1
     },
     {
+      "path": "/blog-test-01/trend-en/posts/2026-12-10-1410-nakai-miho.html",
+      "users": 1,
+      "views": 1
+    },
+    {
       "path": "/blog-test-01/trend-ja/",
       "users": 1,
       "views": 2
@@ -94,5 +99,5 @@
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-10T22:17:46.145Z"
+  "checkedAt": "2026-12-10T23:45:32.021Z"
 }
