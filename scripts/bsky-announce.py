@@ -39,8 +39,10 @@ def main():
     host=next((v['serviceEndpoint'] for v in session.get('didDoc',{}).get('service',[]) if v.get('id')=='#atproto_pds'),'https://bsky.social')
     for key,title in candidates[:4]:
         url='https://history-in-the-making.github.io/blog-test-01/'+key
+        url += '?utm_source=bluesky&utm_medium=social&utm_campaign=article_announcement'
+        tags={'hololive':['ホロライブ'],'nijisanji':['にじさんじ'],'trend-ja':['ニュース'],'trend-en':['News']}.get(key.split('/')[0],['ネット文化'])
         prefix=caption(key,title)[:max(0,299-len(url))]+'\n'
-        record={'$type':'app.bsky.feed.post','text':prefix+url,'createdAt':datetime.now(timezone.utc).isoformat(),'langs':['en' if key.startswith('trend-en/') else 'ja'],'facets':[{'index':{'byteStart':len(prefix.encode()),'byteEnd':len((prefix+url).encode())},'features':[{'$type':'app.bsky.richtext.facet#link','uri':url}]}]}
+        record={'$type':'app.bsky.feed.post','text':prefix+url,'createdAt':datetime.now(timezone.utc).isoformat(),'langs':['en' if key.startswith('trend-en/') else 'ja'],'tags':tags,'facets':[{'index':{'byteStart':len(prefix.encode()),'byteEnd':len((prefix+url).encode())},'features':[{'$type':'app.bsky.richtext.facet#link','uri':url}]}]}
         request(host+'/xrpc/com.atproto.repo.createRecord',{'repo':session['did'],'collection':'app.bsky.feed.post','record':record},'Bearer '+session['accessJwt'])
         seen.add(key)
         save(state,seen)
