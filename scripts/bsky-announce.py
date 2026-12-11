@@ -52,7 +52,7 @@ def upload_thumbnail(host,session,key,title):
     req=urllib.request.Request(host+'/xrpc/com.atproto.repo.uploadBlob',data=data,headers={'Authorization':'Bearer '+session['accessJwt'],'Content-Type':'image/jpeg'})
     with urllib.request.urlopen(req,timeout=30) as response:
         blob=json.load(response)['blob']
-    return {'$type':'app.bsky.embed.images','images':[{'image':blob,'alt':title[:900],'aspectRatio':{'width':1200,'height':630}}]}
+    return blob
 def main():
     handle=os.environ.get('BSKY_HANDLE')
     password=os.environ.get('BSKY_APP_PASSWORD')
@@ -78,10 +78,12 @@ def main():
         tags={'hololive':['ホロライブ'],'nijisanji':['にじさんじ'],'trend-ja':['ニュース'],'trend-en':['News']}.get(key.split('/')[0],['ネット文化'])
         prefix=caption(key,title)[:max(0,299-len(url))]+'\n'
         record={'$type':'app.bsky.feed.post','text':prefix+url,'createdAt':datetime.now(timezone.utc).isoformat(),'langs':['en' if key.startswith('trend-en/') else 'ja'],'tags':tags,'facets':[{'index':{'byteStart':len(prefix.encode()),'byteEnd':len((prefix+url).encode())},'features':[{'$type':'app.bsky.richtext.facet#link','uri':url}]}]}
+        external={'uri':url,'title':title[:300],'description':caption(key,title) or title[:300]}
         try:
-            record['embed']=upload_thumbnail(host,session,key,title)
+            external['thumb']=upload_thumbnail(host,session,key,title)
         except Exception as exc:
-            print('Thumbnail unavailable; posting text:',type(exc).__name__)
+            print('Thumbnail unavailable; posting link card:',type(exc).__name__)
+        record['embed']={'$type':'app.bsky.embed.external','external':external}
         request(host+'/xrpc/com.atproto.repo.createRecord',{'repo':session['did'],'collection':'app.bsky.feed.post','record':record},'Bearer '+session['accessJwt'])
         seen.add(key)
         save(state,seen)
