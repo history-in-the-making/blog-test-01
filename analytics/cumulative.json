@@ -25,7 +25,7 @@
     {
       "path": "/blog-test-01/nijisanji/",
       "users": 1,
-      "views": 3
+      "views": 5
     },
     {
       "path": "/blog-test-01/nijisanji/posts/2026-12-04-winterdate.html",
@@ -38,9 +38,19 @@
       "views": 1
     },
     {
+      "path": "/blog-test-01/nijisanji/posts/2026-12-10-maimoto-ddt.html",
+      "users": 1,
+      "views": 1
+    },
+    {
       "path": "/blog-test-01/posts/2026-12-09-sound-mad.html",
       "users": 1,
       "views": 1
+    },
+    {
+      "path": "/blog-test-01/posts/2026-12-11-tag-culture.html",
+      "users": 1,
+      "views": 2
     },
     {
       "path": "/blog-test-01/trend-en/",
@@ -65,7 +75,7 @@
     {
       "path": "/blog-test-01/trend-ja/posts/2026-12-05-1115-line-yahoo.html",
       "users": 1,
-      "views": 1
+      "views": 2
     },
     {
       "path": "/blog-test-01/trend-ja/posts/2026-12-08-0215-pension-support.html",
@@ -99,5 +109,5 @@
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-11T04:54:48.927Z"
+  "checkedAt": "2026-12-11T06:32:33.695Z"
 }
