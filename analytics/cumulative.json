@@ -3,6 +3,11 @@
   "endDate": "today",
   "rows": [
     {
+      "path": "/blog-test-01/trend-en/posts/2026-12-11-2210-punch-followup.html",
+      "users": 3,
+      "views": 3
+    },
+    {
       "path": "/blog-test-01/",
       "users": 2,
       "views": 6
@@ -68,11 +73,6 @@
       "views": 1
     },
     {
-      "path": "/blog-test-01/trend-en/posts/2026-12-11-2210-punch-followup.html",
-      "users": 1,
-      "views": 1
-    },
-    {
       "path": "/blog-test-01/trend-ja/",
       "users": 1,
       "views": 2
@@ -114,5 +114,5 @@
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-11T21:02:54.403Z"
+  "checkedAt": "2026-12-11T22:18:36.310Z"
 }
