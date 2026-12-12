@@ -73,6 +73,11 @@
       "views": 1
     },
     {
+      "path": "/blog-test-01/trend-en/posts/2026-12-12-0410-harugatomori.html",
+      "users": 1,
+      "views": 1
+    },
+    {
       "path": "/blog-test-01/trend-ja/",
       "users": 1,
       "views": 2
@@ -111,8 +116,13 @@
       "path": "/blog-test-01/trend-ja/posts/2026-12-10-1210-mt09.html",
       "users": 1,
       "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-12-1010-miyagawa-hanako.html",
+      "users": 1,
+      "views": 1
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-12T05:53:36.611Z"
+  "checkedAt": "2026-12-12T07:20:34.939Z"
 }
