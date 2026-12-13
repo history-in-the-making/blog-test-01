@@ -121,8 +121,13 @@
       "path": "/blog-test-01/trend-ja/posts/2026-12-12-1010-miyagawa-hanako.html",
       "users": 1,
       "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-13-0710-paddock.html",
+      "users": 1,
+      "views": 1
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-13T02:44:57.023Z"
+  "checkedAt": "2026-12-13T04:32:46.021Z"
 }
