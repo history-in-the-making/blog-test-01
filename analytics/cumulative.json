@@ -146,8 +146,13 @@
       "path": "/blog-test-01/trend-ja/posts/2026-12-13-0710-paddock.html",
       "users": 1,
       "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-15-2210-ozono.html",
+      "users": 1,
+      "views": 1
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-15T18:02:30.918Z"
+  "checkedAt": "2026-12-15T19:39:49.269Z"
 }
