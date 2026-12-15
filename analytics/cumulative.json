@@ -58,6 +58,11 @@
       "views": 1
     },
     {
+      "path": "/blog-test-01/nijisanji/posts/2026-12-15-sanrio-party.html",
+      "users": 1,
+      "views": 2
+    },
+    {
       "path": "/blog-test-01/posts/2026-12-09-sound-mad.html",
       "users": 1,
       "views": 1
@@ -144,5 +149,5 @@
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-15T14:47:10.279Z"
+  "checkedAt": "2026-12-15T16:31:47.375Z"
 }
