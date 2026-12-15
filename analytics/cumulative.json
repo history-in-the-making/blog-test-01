@@ -48,6 +48,11 @@
       "views": 1
     },
     {
+      "path": "/blog-test-01/nijisanji/posts/2026-12-14-nijikimi-station.html",
+      "users": 1,
+      "views": 1
+    },
+    {
       "path": "/blog-test-01/posts/2026-12-09-sound-mad.html",
       "users": 1,
       "views": 1
@@ -134,5 +139,5 @@
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-15T05:20:59.739Z"
+  "checkedAt": "2026-12-15T07:12:22.272Z"
 }
