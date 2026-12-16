@@ -538,7 +538,17 @@
       "views": 1
     },
     {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-06-1015-maebashi-bear.html",
+      "users": 1,
+      "views": 1
+    },
+    {
       "path": "/blog-test-01/trend-ja/posts/2026-12-06-1815-takigawa.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-06-2115-date.html",
       "users": 1,
       "views": 1
     },
@@ -554,6 +564,11 @@
     },
     {
       "path": "/blog-test-01/trend-ja/posts/2026-12-07-2215-corolla.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-08-0115-rakuten-data.html",
       "users": 1,
       "views": 1
     },
@@ -669,6 +684,11 @@
     },
     {
       "path": "/blog-test-01/trend-ja/posts/2026-12-11-0210-early-weather.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-11-0510-mcdonalds-party.html",
       "users": 1,
       "views": 1
     },
@@ -828,11 +848,21 @@
       "views": 1
     },
     {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-16-0510-newman.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-16-0610-kawaguchi.html",
+      "users": 1,
+      "views": 1
+    },
+    {
       "path": "/blog-test-01/trend-ja/posts/2026-12-16-0810-trendmicro.html",
       "users": 1,
       "views": 1
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-16T18:55:53.950Z"
+  "checkedAt": "2026-12-16T19:32:41.239Z"
 }
