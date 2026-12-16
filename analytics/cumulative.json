@@ -8,14 +8,34 @@
       "views": 6
     },
     {
+      "path": "/blog-test-01/",
+      "users": 3,
+      "views": 8
+    },
+    {
       "path": "/blog-test-01/trend-en/posts/2026-12-11-2210-punch-followup.html",
       "users": 3,
       "views": 4
     },
     {
-      "path": "/blog-test-01/",
+      "path": "/blog-test-01/hololive/posts/2026-12-15-towa-dominex.html",
       "users": 2,
-      "views": 6
+      "views": 2
+    },
+    {
+      "path": "/blog-test-01/nijisanji/posts/2026-12-15-sanrio-party.html",
+      "users": 2,
+      "views": 4
+    },
+    {
+      "path": "/blog-test-01/trend-en/posts/2026-12-13-0110-hiiragi-tsurugi.html",
+      "users": 2,
+      "views": 2
+    },
+    {
+      "path": "/blog-test-01/trend-ja/",
+      "users": 2,
+      "views": 4
     },
     {
       "path": "/blog-test-01/hololive/",
@@ -29,11 +49,6 @@
     },
     {
       "path": "/blog-test-01/hololive/posts/2026-12-08-mio-wolfmare.html",
-      "users": 1,
-      "views": 1
-    },
-    {
-      "path": "/blog-test-01/hololive/posts/2026-12-15-towa-dominex.html",
       "users": 1,
       "views": 1
     },
@@ -73,9 +88,9 @@
       "views": 1
     },
     {
-      "path": "/blog-test-01/nijisanji/posts/2026-12-15-sanrio-party.html",
+      "path": "/blog-test-01/nijisanji/posts/2026-12-15-nonoha-salome.html",
       "users": 1,
-      "views": 3
+      "views": 1
     },
     {
       "path": "/blog-test-01/posts/2026-12-09-sound-mad.html",
@@ -88,12 +103,117 @@
       "views": 2
     },
     {
+      "path": "/blog-test-01/posts/2026-12-15-content-tree.html",
+      "users": 1,
+      "views": 1
+    },
+    {
       "path": "/blog-test-01/trend-en/",
       "users": 1,
       "views": 3
     },
     {
+      "path": "/blog-test-01/trend-en/posts/2026-12-05-1515-honda.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-en/posts/2026-12-05-1815-nagasaki-shimizu.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-en/posts/2026-12-05-2315-harbs.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-en/posts/2026-12-06-0115-bitcoin.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-en/posts/2026-12-06-0215-jojo-arima.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-en/posts/2026-12-06-0315-manutd.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-en/posts/2026-12-06-0515-fortnite.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-en/posts/2026-12-06-1015-maebashi-bear.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-en/posts/2026-12-06-1115-shabuyo.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-en/posts/2026-12-06-1215-sanma.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-en/posts/2026-12-07-1615-katsuya.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-en/posts/2026-12-08-0315-uneno.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-en/posts/2026-12-08-1215-jsdf-training.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-en/posts/2026-12-08-1715-watanabe.html",
+      "users": 1,
+      "views": 1
+    },
+    {
       "path": "/blog-test-01/trend-en/posts/2026-12-08-2051-jun-maeda.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-en/posts/2026-12-08-2315-nakada-noa.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-en/posts/2026-12-09-1208-moriguchi.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-en/posts/2026-12-09-1710-tsuzuki.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-en/posts/2026-12-09-2210-gamba-urawa.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-en/posts/2026-12-10-0210-totk.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-en/posts/2026-12-10-1110-google-search.html",
       "users": 1,
       "views": 1
     },
@@ -103,12 +223,67 @@
       "views": 1
     },
     {
+      "path": "/blog-test-01/trend-en/posts/2026-12-10-1610-jal562.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-en/posts/2026-12-10-2010-whopper.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-en/posts/2026-12-11-0310-gt7.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-en/posts/2026-12-11-0510-mcdonalds-party.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-en/posts/2026-12-11-0610-ohasa.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-en/posts/2026-12-11-1610-iis.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-en/posts/2026-12-11-2010-rakuten-benefit.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-en/posts/2026-12-12-0110-teppu-tokyo.html",
+      "users": 1,
+      "views": 1
+    },
+    {
       "path": "/blog-test-01/trend-en/posts/2026-12-12-0410-harugatomori.html",
       "users": 1,
       "views": 1
     },
     {
-      "path": "/blog-test-01/trend-en/posts/2026-12-13-0110-hiiragi-tsurugi.html",
+      "path": "/blog-test-01/trend-en/posts/2026-12-12-1710-chateraise-xmas.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-en/posts/2026-12-12-2010-sakanaction-dome.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-en/posts/2026-12-12-2310-hato-eto.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-en/posts/2026-12-13-1010-kawakami.html",
       "users": 1,
       "views": 1
     },
@@ -118,14 +293,79 @@
       "views": 1
     },
     {
-      "path": "/blog-test-01/trend-ja/",
+      "path": "/blog-test-01/trend-en/posts/2026-12-13-1710-tonami.html",
       "users": 1,
-      "views": 2
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-en/posts/2026-12-13-1810-tanaka-yuko.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-en/posts/2026-12-13-2210-mikumo.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-en/posts/2026-12-14-0110-yamazaki-rena.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-en/posts/2026-12-14-0810-oguri.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-en/posts/2026-12-14-0910-bts-arirang.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-en/posts/2026-12-14-1610-mcdonalds-kimetsu.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-en/posts/2026-12-14-2010-cdtv-christmas.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-en/posts/2026-12-14-2310-silver-palace.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-en/posts/2026-12-15-0210-tax-support.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-en/posts/2026-12-15-0810-oracle.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-en/posts/2026-12-15-1010-azur-lane.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-en/posts/2026-12-16-0710-shingeki-quest.html",
+      "users": 1,
+      "views": 1
     },
     {
       "path": "/blog-test-01/trend-ja/posts/2026-12-05-1115-line-yahoo.html",
       "users": 1,
       "views": 3
+    },
+    {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-06-0915-fukuoka-marathon.html",
+      "users": 1,
+      "views": 1
     },
     {
       "path": "/blog-test-01/trend-ja/posts/2026-12-08-0215-pension-support.html",
@@ -153,7 +393,27 @@
       "views": 1
     },
     {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-09-1306-fns-timetable.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-10-0010-kitamura.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-10-0210-totk.html",
+      "users": 1,
+      "views": 1
+    },
+    {
       "path": "/blog-test-01/trend-ja/posts/2026-12-10-1210-mt09.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-11-1410-tga.html",
       "users": 1,
       "views": 1
     },
@@ -168,11 +428,26 @@
       "views": 1
     },
     {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-15-1810-sukiya-wagyu.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-15-2010-onimusha-dlc.html",
+      "users": 1,
+      "views": 1
+    },
+    {
       "path": "/blog-test-01/trend-ja/posts/2026-12-15-2210-ozono.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-16-0010-bleu-bleuet.html",
       "users": 1,
       "views": 1
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-16T07:33:25.985Z"
+  "checkedAt": "2026-12-16T08:36:31.871Z"
 }
