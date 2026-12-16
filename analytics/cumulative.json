@@ -3,12 +3,12 @@
   "endDate": "today",
   "rows": [
     {
-      "path": "/blog-test-01/trend-en/posts/2026-12-11-2210-punch-followup.html",
-      "users": 3,
-      "views": 4
+      "path": "/blog-test-01/trend-en/posts/2026-12-15-1910-kondo.html",
+      "users": 6,
+      "views": 6
     },
     {
-      "path": "/blog-test-01/trend-en/posts/2026-12-15-1910-kondo.html",
+      "path": "/blog-test-01/trend-en/posts/2026-12-11-2210-punch-followup.html",
       "users": 3,
       "views": 4
     },
@@ -60,7 +60,7 @@
     {
       "path": "/blog-test-01/nijisanji/posts/2026-12-10-maimoto-ddt.html",
       "users": 1,
-      "views": 1
+      "views": 2
     },
     {
       "path": "/blog-test-01/nijisanji/posts/2026-12-14-nijikimi-station.html",
@@ -125,7 +125,7 @@
     {
       "path": "/blog-test-01/trend-ja/posts/2026-12-05-1115-line-yahoo.html",
       "users": 1,
-      "views": 2
+      "views": 3
     },
     {
       "path": "/blog-test-01/trend-ja/posts/2026-12-08-0215-pension-support.html",
@@ -174,5 +174,5 @@
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-16T06:23:23.280Z"
+  "checkedAt": "2026-12-16T07:33:25.985Z"
 }
