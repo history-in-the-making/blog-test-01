@@ -63,6 +63,11 @@
       "views": 2
     },
     {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-10-1210-mt09.html",
+      "users": 2,
+      "views": 2
+    },
+    {
       "path": "/blog-test-01/hololive/",
       "users": 1,
       "views": 2
@@ -593,6 +598,11 @@
       "views": 1
     },
     {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-08-1215-jsdf-training.html",
+      "users": 1,
+      "views": 1
+    },
+    {
       "path": "/blog-test-01/trend-ja/posts/2026-12-08-1315-nakai.html",
       "users": 1,
       "views": 1
@@ -638,6 +648,16 @@
       "views": 1
     },
     {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-09-1910-ikuta.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-09-2210-gamba-urawa.html",
+      "users": 1,
+      "views": 1
+    },
+    {
       "path": "/blog-test-01/trend-ja/posts/2026-12-10-0010-kitamura.html",
       "users": 1,
       "views": 1
@@ -663,12 +683,12 @@
       "views": 1
     },
     {
-      "path": "/blog-test-01/trend-ja/posts/2026-12-10-1210-mt09.html",
+      "path": "/blog-test-01/trend-ja/posts/2026-12-10-1510-saitama-flu.html",
       "users": 1,
       "views": 1
     },
     {
-      "path": "/blog-test-01/trend-ja/posts/2026-12-10-1510-saitama-flu.html",
+      "path": "/blog-test-01/trend-ja/posts/2026-12-10-1910-hara.html",
       "users": 1,
       "views": 1
     },
@@ -773,6 +793,11 @@
       "views": 1
     },
     {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-13-1810-tanaka-yuko.html",
+      "users": 1,
+      "views": 1
+    },
+    {
       "path": "/blog-test-01/trend-ja/posts/2026-12-13-2210-mikumo.html",
       "users": 1,
       "views": 1
@@ -864,5 +889,5 @@
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-16T19:32:41.239Z"
+  "checkedAt": "2026-12-16T20:16:08.182Z"
 }
