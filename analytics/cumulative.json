@@ -33,6 +33,11 @@
       "views": 1
     },
     {
+      "path": "/blog-test-01/hololive/posts/2026-12-16-holodori-winter.html",
+      "users": 1,
+      "views": 1
+    },
+    {
       "path": "/blog-test-01/nijisanji/",
       "users": 1,
       "views": 5
@@ -169,5 +174,5 @@
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-16T03:23:52.782Z"
+  "checkedAt": "2026-12-16T04:11:08.304Z"
 }
