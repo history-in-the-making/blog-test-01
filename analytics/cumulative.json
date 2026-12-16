@@ -4,8 +4,8 @@
   "rows": [
     {
       "path": "/blog-test-01/trend-en/posts/2026-12-15-1910-kondo.html",
-      "users": 10,
-      "views": 11
+      "users": 11,
+      "views": 13
     },
     {
       "path": "/blog-test-01/",
@@ -91,6 +91,11 @@
       "path": "/blog-test-01/nijisanji/posts/2026-12-10-maimoto-ddt.html",
       "users": 1,
       "views": 2
+    },
+    {
+      "path": "/blog-test-01/nijisanji/posts/2026-12-10-nijinana-battle.html",
+      "users": 1,
+      "views": 1
     },
     {
       "path": "/blog-test-01/nijisanji/posts/2026-12-14-concerto-bluray.html",
@@ -599,5 +604,5 @@
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-16T15:14:32.652Z"
+  "checkedAt": "2026-12-16T15:57:01.820Z"
 }
