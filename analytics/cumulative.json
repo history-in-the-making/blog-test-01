@@ -43,6 +43,11 @@
       "views": 2
     },
     {
+      "path": "/blog-test-01/trend-en/posts/2026-12-14-2010-cdtv-christmas.html",
+      "users": 2,
+      "views": 2
+    },
+    {
       "path": "/blog-test-01/trend-ja/",
       "users": 2,
       "views": 4
@@ -323,6 +328,11 @@
       "views": 1
     },
     {
+      "path": "/blog-test-01/trend-en/posts/2026-12-11-0810-kubo.html",
+      "users": 1,
+      "views": 1
+    },
+    {
       "path": "/blog-test-01/trend-en/posts/2026-12-11-1610-iis.html",
       "users": 1,
       "views": 1
@@ -354,6 +364,11 @@
     },
     {
       "path": "/blog-test-01/trend-en/posts/2026-12-12-1710-chateraise-xmas.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-en/posts/2026-12-12-1910-takei.html",
       "users": 1,
       "views": 1
     },
@@ -419,11 +434,6 @@
     },
     {
       "path": "/blog-test-01/trend-en/posts/2026-12-14-1910-nakayoshi-mashiro.html",
-      "users": 1,
-      "views": 1
-    },
-    {
-      "path": "/blog-test-01/trend-en/posts/2026-12-14-2010-cdtv-christmas.html",
       "users": 1,
       "views": 1
     },
@@ -528,6 +538,11 @@
       "views": 1
     },
     {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-11-1710-armored-core.html",
+      "users": 1,
+      "views": 1
+    },
+    {
       "path": "/blog-test-01/trend-ja/posts/2026-12-12-0110-teppu-tokyo.html",
       "users": 1,
       "views": 1
@@ -574,5 +589,5 @@
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-16T11:28:20.186Z"
+  "checkedAt": "2026-12-16T12:16:04.278Z"
 }
