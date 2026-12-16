@@ -8,6 +8,11 @@
       "views": 4
     },
     {
+      "path": "/blog-test-01/trend-en/posts/2026-12-15-1910-kondo.html",
+      "users": 3,
+      "views": 4
+    },
+    {
       "path": "/blog-test-01/",
       "users": 2,
       "views": 6
@@ -113,11 +118,6 @@
       "views": 1
     },
     {
-      "path": "/blog-test-01/trend-en/posts/2026-12-15-1910-kondo.html",
-      "users": 1,
-      "views": 1
-    },
-    {
       "path": "/blog-test-01/trend-ja/",
       "users": 1,
       "views": 2
@@ -174,5 +174,5 @@
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-16T04:11:08.304Z"
+  "checkedAt": "2026-12-16T04:55:56.564Z"
 }
