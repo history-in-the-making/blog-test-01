@@ -4,8 +4,8 @@
   "rows": [
     {
       "path": "/blog-test-01/trend-en/posts/2026-12-15-1910-kondo.html",
-      "users": 7,
-      "views": 8
+      "users": 8,
+      "views": 9
     },
     {
       "path": "/blog-test-01/",
@@ -569,5 +569,5 @@
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-16T09:36:04.394Z"
+  "checkedAt": "2026-12-16T10:32:03.305Z"
 }
