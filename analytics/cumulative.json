@@ -4,8 +4,8 @@
   "rows": [
     {
       "path": "/blog-test-01/trend-en/posts/2026-12-15-1910-kondo.html",
-      "users": 8,
-      "views": 9
+      "users": 9,
+      "views": 10
     },
     {
       "path": "/blog-test-01/",
@@ -453,6 +453,11 @@
       "views": 1
     },
     {
+      "path": "/blog-test-01/trend-en/posts/2026-12-16-1310-rikuryu-marriage.html",
+      "users": 1,
+      "views": 1
+    },
+    {
       "path": "/blog-test-01/trend-ja/posts/2026-12-05-1115-line-yahoo.html",
       "users": 1,
       "views": 3
@@ -569,5 +574,5 @@
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-16T10:32:03.305Z"
+  "checkedAt": "2026-12-16T11:28:20.186Z"
 }
