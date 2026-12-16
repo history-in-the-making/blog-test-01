@@ -138,6 +138,11 @@
       "views": 1
     },
     {
+      "path": "/blog-test-01/trend-en/posts/2026-12-05-0715-benefit.html",
+      "users": 1,
+      "views": 1
+    },
+    {
       "path": "/blog-test-01/trend-en/posts/2026-12-05-1015-anju.html",
       "users": 1,
       "views": 1
@@ -543,6 +548,11 @@
       "views": 1
     },
     {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-11-2010-rakuten-benefit.html",
+      "users": 1,
+      "views": 1
+    },
+    {
       "path": "/blog-test-01/trend-ja/posts/2026-12-12-0110-teppu-tokyo.html",
       "users": 1,
       "views": 1
@@ -589,5 +599,5 @@
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-16T12:16:04.278Z"
+  "checkedAt": "2026-12-16T13:29:49.031Z"
 }
