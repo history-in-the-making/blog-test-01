@@ -93,6 +93,11 @@
       "views": 1
     },
     {
+      "path": "/blog-test-01/trend-en/posts/2026-12-13-0110-hiiragi-tsurugi.html",
+      "users": 1,
+      "views": 1
+    },
+    {
       "path": "/blog-test-01/trend-en/posts/2026-12-13-1410-gpf-men.html",
       "users": 1,
       "views": 1
@@ -159,5 +164,5 @@
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-15T23:29:42.727Z"
+  "checkedAt": "2026-12-16T00:36:55.576Z"
 }
