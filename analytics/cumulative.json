@@ -558,6 +558,11 @@
       "views": 1
     },
     {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-06-2215-odawara.html",
+      "users": 1,
+      "views": 1
+    },
+    {
       "path": "/blog-test-01/trend-ja/posts/2026-12-07-0415-triplets.html",
       "users": 1,
       "views": 1
@@ -604,6 +609,11 @@
     },
     {
       "path": "/blog-test-01/trend-ja/posts/2026-12-08-1315-nakai.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-08-1515-takahashi.html",
       "users": 1,
       "views": 1
     },
@@ -679,6 +689,11 @@
     },
     {
       "path": "/blog-test-01/trend-ja/posts/2026-12-10-0910-inaba.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-10-1010-iwasaki.html",
       "users": 1,
       "views": 1
     },
@@ -889,5 +904,5 @@
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-16T20:16:08.182Z"
+  "checkedAt": "2026-12-16T21:09:46.191Z"
 }
