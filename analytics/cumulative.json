@@ -78,6 +78,11 @@
       "views": 2
     },
     {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-17-0410-senryokugai.html",
+      "users": 2,
+      "views": 2
+    },
+    {
       "path": "/blog-test-01/hololive-en/",
       "users": 1,
       "views": 2
@@ -1039,5 +1044,5 @@
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-17T05:27:55.654Z"
+  "checkedAt": "2026-12-17T06:14:12.250Z"
 }
