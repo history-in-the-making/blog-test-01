@@ -1041,8 +1041,13 @@
       "path": "/blog-test-01/trend-ja/posts/2026-12-16-2210-kouhaku-judges.html",
       "users": 1,
       "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-17-0110-akashi-arcade.html",
+      "users": 1,
+      "views": 1
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-17T06:14:12.250Z"
+  "checkedAt": "2026-12-17T07:22:52.569Z"
 }
