@@ -53,6 +53,11 @@
       "views": 2
     },
     {
+      "path": "/blog-test-01/nijisanji/posts/2026-12-17-silver-palace-relay.html",
+      "users": 2,
+      "views": 2
+    },
+    {
       "path": "/blog-test-01/trend-en/posts/2026-12-13-0110-hiiragi-tsurugi.html",
       "users": 2,
       "views": 2
@@ -259,11 +264,6 @@
     },
     {
       "path": "/blog-test-01/nijisanji/posts/2026-12-15-nonoha-salome.html",
-      "users": 1,
-      "views": 1
-    },
-    {
-      "path": "/blog-test-01/nijisanji/posts/2026-12-17-silver-palace-relay.html",
       "users": 1,
       "views": 1
     },
@@ -1059,5 +1059,5 @@
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-18T09:16:06.469Z"
+  "checkedAt": "2026-12-18T10:14:30.362Z"
 }
