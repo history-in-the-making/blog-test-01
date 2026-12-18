@@ -1056,8 +1056,13 @@
       "path": "/blog-test-01/trend-ja/posts/2026-12-17-0110-akashi-arcade.html",
       "users": 1,
       "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-18-0310-kokumin-quiz.html",
+      "users": 1,
+      "views": 1
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-18T10:58:50.719Z"
+  "checkedAt": "2026-12-18T11:38:09.257Z"
 }
