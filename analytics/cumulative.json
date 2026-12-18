@@ -9,8 +9,8 @@
     },
     {
       "path": "/blog-test-01/",
-      "users": 4,
-      "views": 10
+      "users": 5,
+      "views": 14
     },
     {
       "path": "/blog-test-01/nijisanji/",
@@ -294,6 +294,11 @@
     },
     {
       "path": "/blog-test-01/posts/2026-12-15-manga-comments.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/posts/2026-12-18-my-memory.html",
       "users": 1,
       "views": 1
     },
@@ -1069,5 +1074,5 @@
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-18T18:37:41.375Z"
+  "checkedAt": "2026-12-18T19:28:01.400Z"
 }
