@@ -1076,8 +1076,13 @@
       "path": "/blog-test-01/trend-ja/posts/2026-12-18-0310-kokumin-quiz.html",
       "users": 1,
       "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-19-0210-kabaya.html",
+      "users": 1,
+      "views": 1
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-19T20:34:33.800Z"
+  "checkedAt": "2026-12-19T21:11:50.077Z"
 }
