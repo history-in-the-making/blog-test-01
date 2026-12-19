@@ -13,14 +13,14 @@
       "views": 14
     },
     {
+      "path": "/blog-test-01/nijisanji/posts/2026-12-17-silver-palace-relay.html",
+      "users": 4,
+      "views": 5
+    },
+    {
       "path": "/blog-test-01/nijisanji/",
       "users": 3,
       "views": 9
-    },
-    {
-      "path": "/blog-test-01/nijisanji/posts/2026-12-17-silver-palace-relay.html",
-      "users": 3,
-      "views": 4
     },
     {
       "path": "/blog-test-01/trend-en/",
@@ -1079,5 +1079,5 @@
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-19T12:35:40.576Z"
+  "checkedAt": "2026-12-19T13:24:21.717Z"
 }
