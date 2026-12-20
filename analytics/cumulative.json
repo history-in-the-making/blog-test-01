@@ -368,6 +368,11 @@
       "views": 1
     },
     {
+      "path": "/blog-test-01/trend-en/posts/2026-12-06-0615-abe-uta.html",
+      "users": 1,
+      "views": 1
+    },
+    {
       "path": "/blog-test-01/trend-en/posts/2026-12-06-0715-hirano.html",
       "users": 1,
       "views": 1
@@ -664,6 +669,11 @@
     },
     {
       "path": "/blog-test-01/trend-en/posts/2026-12-16-1310-rikuryu-marriage.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-en/posts/2026-12-20-1010-haaland-santa.html",
       "users": 1,
       "views": 1
     },
@@ -1094,5 +1104,5 @@
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-20T16:35:31.594Z"
+  "checkedAt": "2026-12-20T17:34:49.332Z"
 }
