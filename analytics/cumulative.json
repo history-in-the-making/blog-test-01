@@ -1101,8 +1101,13 @@
       "path": "/blog-test-01/trend-ja/posts/2026-12-19-0210-kabaya.html",
       "users": 1,
       "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-20-1910-nagano-higashi.html",
+      "users": 1,
+      "views": 1
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-20T17:34:49.332Z"
+  "checkedAt": "2026-12-20T18:26:20.452Z"
 }
