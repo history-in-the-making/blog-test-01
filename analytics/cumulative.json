@@ -9,8 +9,8 @@
     },
     {
       "path": "/blog-test-01/nijisanji/posts/2026-12-17-silver-palace-relay.html",
-      "users": 6,
-      "views": 7
+      "users": 7,
+      "views": 11
     },
     {
       "path": "/blog-test-01/",
@@ -264,6 +264,11 @@
     },
     {
       "path": "/blog-test-01/nijisanji/posts/2026-12-15-nonoha-salome.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/nijisanji/posts/2026-12-16-shino-yamanote.html",
       "users": 1,
       "views": 1
     },
@@ -1089,5 +1094,5 @@
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-20T14:00:00.184Z"
+  "checkedAt": "2026-12-20T14:48:10.353Z"
 }
