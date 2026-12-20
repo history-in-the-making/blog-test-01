@@ -1078,11 +1078,16 @@
       "views": 1
     },
     {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-18-1210-stranger-than-heaven.html",
+      "users": 1,
+      "views": 2
+    },
+    {
       "path": "/blog-test-01/trend-ja/posts/2026-12-19-0210-kabaya.html",
       "users": 1,
       "views": 1
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-20T04:32:08.523Z"
+  "checkedAt": "2026-12-20T05:16:45.418Z"
 }
