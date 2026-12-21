@@ -908,6 +908,11 @@
       "views": 1
     },
     {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-11-0910-kora.html",
+      "users": 1,
+      "views": 1
+    },
+    {
       "path": "/blog-test-01/trend-ja/posts/2026-12-11-1110-zenginkyo.html",
       "users": 1,
       "views": 1
@@ -1114,5 +1119,5 @@
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-21T11:40:08.675Z"
+  "checkedAt": "2026-12-21T12:28:12.616Z"
 }
