@@ -1116,8 +1116,13 @@
       "path": "/blog-test-01/trend-ja/posts/2026-12-20-1910-nagano-higashi.html",
       "users": 1,
       "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-21-1810-fujii-kaze.html",
+      "users": 1,
+      "views": 1
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-21T14:30:20.723Z"
+  "checkedAt": "2026-12-21T15:21:55.684Z"
 }
