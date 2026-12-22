@@ -698,6 +698,11 @@
       "views": 1
     },
     {
+      "path": "/blog-test-01/trend-en/posts/2026-12-22-1910-fancl.html",
+      "users": 1,
+      "views": 1
+    },
+    {
       "path": "/blog-test-01/trend-ja/posts/2026-12-04-2202.html",
       "users": 1,
       "views": 1
@@ -1139,5 +1144,5 @@
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-22T13:11:19.601Z"
+  "checkedAt": "2026-12-22T14:13:51.219Z"
 }
