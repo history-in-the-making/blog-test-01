@@ -13,19 +13,19 @@
       "views": 13
     },
     {
+      "path": "/blog-test-01/trend-ja/",
+      "users": 6,
+      "views": 9
+    },
+    {
       "path": "/blog-test-01/",
       "users": 5,
       "views": 14
     },
     {
-      "path": "/blog-test-01/trend-ja/",
-      "users": 5,
-      "views": 8
-    },
-    {
       "path": "/blog-test-01/trend-en/",
-      "users": 4,
-      "views": 8
+      "users": 5,
+      "views": 9
     },
     {
       "path": "/blog-test-01/nijisanji/",
@@ -46,6 +46,11 @@
       "path": "/blog-test-01/hololive/posts/2026-12-15-towa-dominex.html",
       "users": 2,
       "views": 2
+    },
+    {
+      "path": "/blog-test-01/nijisanji/index.html",
+      "users": 2,
+      "views": 4
     },
     {
       "path": "/blog-test-01/nijisanji/posts/2026-12-15-sanrio-party.html",
@@ -228,11 +233,6 @@
       "views": 1
     },
     {
-      "path": "/blog-test-01/nijisanji/index.html",
-      "users": 1,
-      "views": 2
-    },
-    {
       "path": "/blog-test-01/nijisanji/posts/2026-12-04-winterdate.html",
       "users": 1,
       "views": 1
@@ -301,6 +301,11 @@
       "path": "/blog-test-01/nijisanji/posts/2026-12-22-nijinana-youtube.html",
       "users": 1,
       "views": 1
+    },
+    {
+      "path": "/blog-test-01/nijisanji/posts/2026-12-23-nagao-mirishira6.html",
+      "users": 1,
+      "views": 2
     },
     {
       "path": "/blog-test-01/posts/2026-12-09-sound-mad.html",
@@ -1146,8 +1151,18 @@
       "path": "/blog-test-01/trend-ja/posts/2026-12-23-0610-juryoku-pierrot.html",
       "users": 1,
       "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-23-1010-jra-funds.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-23-1210-manul.html",
+      "users": 1,
+      "views": 1
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-23T07:50:27.841Z"
+  "checkedAt": "2026-12-23T08:48:15.370Z"
 }
