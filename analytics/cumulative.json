@@ -1141,8 +1141,13 @@
       "path": "/blog-test-01/trend-ja/posts/2026-12-21-1810-fujii-kaze.html",
       "users": 1,
       "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-23-0610-juryoku-pierrot.html",
+      "users": 1,
+      "views": 1
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-22T23:59:57.734Z"
+  "checkedAt": "2026-12-23T00:59:04.779Z"
 }
