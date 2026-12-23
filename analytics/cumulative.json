@@ -63,6 +63,11 @@
       "views": 2
     },
     {
+      "path": "/blog-test-01/nijisanji/posts/2026-12-22-nijinana-youtube.html",
+      "users": 2,
+      "views": 2
+    },
+    {
       "path": "/blog-test-01/trend-en/posts/2026-12-13-0110-hiiragi-tsurugi.html",
       "users": 2,
       "views": 2
@@ -294,11 +299,6 @@
     },
     {
       "path": "/blog-test-01/nijisanji/posts/2026-12-18-suzuna-ohasuzu-632.html",
-      "users": 1,
-      "views": 1
-    },
-    {
-      "path": "/blog-test-01/nijisanji/posts/2026-12-22-nijinana-youtube.html",
       "users": 1,
       "views": 1
     },
@@ -1164,5 +1164,5 @@
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-23T14:14:32.483Z"
+  "checkedAt": "2026-12-23T15:09:27.697Z"
 }
