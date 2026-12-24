@@ -1243,7 +1243,17 @@
       "views": 2
     },
     {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-18-2310-yuhaku.html",
+      "users": 1,
+      "views": 1
+    },
+    {
       "path": "/blog-test-01/trend-ja/posts/2026-12-19-0210-kabaya.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-19-0910-uegaki-star.html",
       "users": 1,
       "views": 1
     },
@@ -1289,5 +1299,5 @@
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-24T06:31:54.985Z"
+  "checkedAt": "2026-12-24T07:50:43.989Z"
 }
