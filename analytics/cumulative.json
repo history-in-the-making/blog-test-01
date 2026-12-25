@@ -9,8 +9,8 @@
     },
     {
       "path": "/blog-test-01/nijisanji/posts/2026-12-17-silver-palace-relay.html",
-      "users": 9,
-      "views": 14
+      "users": 10,
+      "views": 15
     },
     {
       "path": "/blog-test-01/trend-ja/",
@@ -1304,5 +1304,5 @@
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-25T19:16:16.792Z"
+  "checkedAt": "2026-12-25T20:01:40.791Z"
 }
