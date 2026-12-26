@@ -14,13 +14,13 @@
     },
     {
       "path": "/blog-test-01/trend-ja/",
-      "users": 6,
-      "views": 9
+      "users": 7,
+      "views": 10
     },
     {
       "path": "/blog-test-01/",
-      "users": 5,
-      "views": 14
+      "users": 6,
+      "views": 16
     },
     {
       "path": "/blog-test-01/trend-en/",
@@ -29,8 +29,8 @@
     },
     {
       "path": "/blog-test-01/nijisanji/",
-      "users": 3,
-      "views": 9
+      "users": 4,
+      "views": 11
     },
     {
       "path": "/blog-test-01/trend-en/posts/2026-12-11-2210-punch-followup.html",
@@ -1309,5 +1309,5 @@
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-26T20:32:35.034Z"
+  "checkedAt": "2026-12-26T21:13:25.606Z"
 }
