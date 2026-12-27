@@ -783,6 +783,11 @@
       "views": 1
     },
     {
+      "path": "/blog-test-01/trend-en/posts/2026-12-15-0310-nakano.html",
+      "users": 1,
+      "views": 1
+    },
+    {
       "path": "/blog-test-01/trend-en/posts/2026-12-15-0410-marty-friedman.html",
       "users": 1,
       "views": 1
@@ -1319,5 +1324,5 @@
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-27T17:26:32.028Z"
+  "checkedAt": "2026-12-27T17:58:45.193Z"
 }
