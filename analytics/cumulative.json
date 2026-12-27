@@ -1306,8 +1306,13 @@
       "path": "/blog-test-01/trend-ja/posts/2026-12-24-0810-snoopy-monomaster.html",
       "users": 1,
       "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-26-0610-yucho-breach.html",
+      "users": 1,
+      "views": 1
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-27T04:20:48.091Z"
+  "checkedAt": "2026-12-27T05:16:26.877Z"
 }
