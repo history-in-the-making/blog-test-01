@@ -10,7 +10,7 @@
     {
       "path": "/blog-test-01/nijisanji/posts/2026-12-17-silver-palace-relay.html",
       "users": 10,
-      "views": 15
+      "views": 16
     },
     {
       "path": "/blog-test-01/trend-ja/",
@@ -40,7 +40,7 @@
     {
       "path": "/blog-test-01/hololive/",
       "users": 2,
-      "views": 8
+      "views": 10
     },
     {
       "path": "/blog-test-01/hololive/posts/2026-12-15-towa-dominex.html",
@@ -1314,5 +1314,5 @@
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-27T05:16:26.877Z"
+  "checkedAt": "2026-12-27T06:07:58.738Z"
 }
