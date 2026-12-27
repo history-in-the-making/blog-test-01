@@ -823,6 +823,11 @@
       "views": 1
     },
     {
+      "path": "/blog-test-01/trend-en/posts/2026-12-27-0710-newcastle-city.html",
+      "users": 1,
+      "views": 1
+    },
+    {
       "path": "/blog-test-01/trend-ja/posts/2026-12-04-2202.html",
       "users": 1,
       "views": 1
@@ -1314,5 +1319,5 @@
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-27T16:03:12.718Z"
+  "checkedAt": "2026-12-27T16:47:48.382Z"
 }
