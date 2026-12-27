@@ -40,7 +40,7 @@
     {
       "path": "/blog-test-01/hololive/",
       "users": 2,
-      "views": 10
+      "views": 12
     },
     {
       "path": "/blog-test-01/hololive/posts/2026-12-15-towa-dominex.html",
@@ -1314,5 +1314,5 @@
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-27T07:07:49.882Z"
+  "checkedAt": "2026-12-27T08:00:18.556Z"
 }
