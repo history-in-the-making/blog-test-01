@@ -43,6 +43,11 @@
       "views": 4
     },
     {
+      "path": "/blog-test-01/trend-en/posts/2026-12-28-1810-nikkei.html",
+      "users": 3,
+      "views": 3
+    },
+    {
       "path": "/blog-test-01/hololive/",
       "users": 2,
       "views": 12
@@ -1344,5 +1349,5 @@
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-29T02:40:31.287Z"
+  "checkedAt": "2026-12-29T04:50:09.934Z"
 }
