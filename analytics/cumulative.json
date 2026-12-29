@@ -98,6 +98,11 @@
       "views": 2
     },
     {
+      "path": "/blog-test-01/nijisanji/posts/2026-12-28-nijikimi-live-songs.html",
+      "users": 2,
+      "views": 2
+    },
+    {
       "path": "/blog-test-01/trend-en/posts/2026-12-13-0110-hiiragi-tsurugi.html",
       "users": 2,
       "views": 2
@@ -429,11 +434,6 @@
     },
     {
       "path": "/blog-test-01/nijisanji/posts/2026-12-24-y4t4-pulsar.html",
-      "users": 1,
-      "views": 1
-    },
-    {
-      "path": "/blog-test-01/nijisanji/posts/2026-12-28-nijikimi-live-songs.html",
       "users": 1,
       "views": 1
     },
@@ -1349,5 +1349,5 @@
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-29T06:19:46.398Z"
+  "checkedAt": "2026-12-29T07:49:18.376Z"
 }
