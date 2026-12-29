@@ -428,6 +428,11 @@
       "views": 1
     },
     {
+      "path": "/blog-test-01/nijisanji/posts/2026-12-28-nijikimi-live-songs.html",
+      "users": 1,
+      "views": 1
+    },
+    {
       "path": "/blog-test-01/posts/2026-12-09-sound-mad.html",
       "users": 1,
       "views": 1
@@ -1339,5 +1344,5 @@
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-29T00:29:46.740Z"
+  "checkedAt": "2026-12-29T02:40:31.287Z"
 }
