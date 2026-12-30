@@ -20,7 +20,7 @@
     {
       "path": "/blog-test-01/",
       "users": 6,
-      "views": 27
+      "views": 29
     },
     {
       "path": "/blog-test-01/trend-en/",
@@ -345,7 +345,7 @@
     {
       "path": "/blog-test-01/nijisanji/posts/2026-12-10-maimoto-ddt.html",
       "users": 1,
-      "views": 2
+      "views": 3
     },
     {
       "path": "/blog-test-01/nijisanji/posts/2026-12-10-standard-goods-10.html",
@@ -865,7 +865,7 @@
     {
       "path": "/blog-test-01/trend-ja/posts/2026-12-05-1115-line-yahoo.html",
       "users": 1,
-      "views": 3
+      "views": 4
     },
     {
       "path": "/blog-test-01/trend-ja/posts/2026-12-05-1515-honda.html",
@@ -1349,5 +1349,5 @@
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-30T03:04:32.351Z"
+  "checkedAt": "2026-12-30T04:03:29.883Z"
 }
