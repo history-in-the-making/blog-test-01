@@ -20,7 +20,7 @@
     {
       "path": "/blog-test-01/",
       "users": 6,
-      "views": 16
+      "views": 27
     },
     {
       "path": "/blog-test-01/trend-en/",
@@ -1349,5 +1349,5 @@
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-30T02:13:00.515Z"
+  "checkedAt": "2026-12-30T03:04:32.351Z"
 }
