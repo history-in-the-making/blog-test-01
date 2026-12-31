@@ -148,6 +148,11 @@
       "views": 2
     },
     {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-31-2310-king-gnu.html",
+      "users": 2,
+      "views": 2
+    },
+    {
       "path": "/blog-test-01/hololive-en/",
       "users": 1,
       "views": 2
@@ -1366,13 +1371,8 @@
       "path": "/blog-test-01/trend-ja/posts/2026-12-30-1810-domoto.html",
       "users": 1,
       "views": 1
-    },
-    {
-      "path": "/blog-test-01/trend-ja/posts/2026-12-31-2310-king-gnu.html",
-      "users": 1,
-      "views": 1
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-31T20:21:41.445Z"
+  "checkedAt": "2026-12-31T21:08:14.105Z"
 }
