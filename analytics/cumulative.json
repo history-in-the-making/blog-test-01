@@ -1346,8 +1346,13 @@
       "path": "/blog-test-01/trend-ja/posts/2026-12-28-0610-nikke-dorothy.html",
       "users": 1,
       "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-30-1810-domoto.html",
+      "users": 1,
+      "views": 1
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2026-12-31T04:49:45.600Z"
+  "checkedAt": "2026-12-31T05:46:53.943Z"
 }
