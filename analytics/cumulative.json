@@ -98,6 +98,11 @@
       "views": 2
     },
     {
+      "path": "/blog-test-01/nijisanji/posts/2026-12-16-shino-yamanote.html",
+      "users": 2,
+      "views": 2
+    },
+    {
       "path": "/blog-test-01/nijisanji/posts/2026-12-22-nijinana-youtube.html",
       "users": 2,
       "views": 2
@@ -389,11 +394,6 @@
     },
     {
       "path": "/blog-test-01/nijisanji/posts/2026-12-15-nonoha-salome.html",
-      "users": 1,
-      "views": 1
-    },
-    {
-      "path": "/blog-test-01/nijisanji/posts/2026-12-16-shino-yamanote.html",
       "users": 1,
       "views": 1
     },
@@ -864,6 +864,11 @@
     },
     {
       "path": "/blog-test-01/trend-en/posts/2026-12-23-0410-avail-pokemon.html",
+      "users": 1,
+      "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-en/posts/2026-12-25-0310-colony.html",
       "users": 1,
       "views": 1
     },
@@ -1389,5 +1394,5 @@
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2027-01-01T20:50:35.117Z"
+  "checkedAt": "2027-01-01T21:28:52.152Z"
 }
