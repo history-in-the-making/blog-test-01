@@ -1376,8 +1376,13 @@
       "path": "/blog-test-01/trend-ja/posts/2026-12-30-1810-domoto.html",
       "users": 1,
       "views": 1
+    },
+    {
+      "path": "/blog-test-01/trend-ja/posts/2027-01-01-1210-asai-kouhaku.html",
+      "users": 1,
+      "views": 1
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2027-01-01T09:57:51.925Z"
+  "checkedAt": "2027-01-01T10:46:04.488Z"
 }
