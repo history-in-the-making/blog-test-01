@@ -1378,6 +1378,11 @@
       "views": 3
     },
     {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-27-1010-sakuma-hanadai.html",
+      "users": 1,
+      "views": 1
+    },
+    {
       "path": "/blog-test-01/trend-ja/posts/2026-12-28-0610-nikke-dorothy.html",
       "users": 1,
       "views": 1
@@ -1394,5 +1399,5 @@
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2027-01-01T21:28:52.152Z"
+  "checkedAt": "2027-01-01T22:07:28.800Z"
 }
