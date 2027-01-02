@@ -42,7 +42,7 @@ jobs:
                   href = dict(attrs).get('href', '')
                   if tag == 'a' and href.startswith('posts/') and href.endswith('.html') and Path(self.directory + href).is_file():
                       urls.add(root + self.directory + href)
-          for directory in ('', 'hololive/', 'nijisanji/', 'trend-ja/', 'trend-en/'):
+          for directory in ('', 'game-choice/', 'reward-planner/', 'game-lookup/'):
               p = Path(directory + 'index.html')
               if p.is_file():
                   urls.add(root + directory)

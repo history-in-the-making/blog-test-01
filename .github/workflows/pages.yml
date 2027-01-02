@@ -46,7 +46,7 @@ jobs:
         id: deployment
         with:
           artifact_name: github-pages-${{ github.run_attempt }}
-      - name: Verify Japanese index and newest article on public Pages
+      - name: Verify public game calendar
         env:
           PAGES_URL: ${{ steps.deployment.outputs.page_url }}
         run: |
@@ -61,13 +61,7 @@ jobs:
 
           import os
           base = os.environ['PAGES_URL'].rstrip('/') + '/'
-          index = Path('trend-ja/index.html').read_bytes()
-          marker = index.partition(b'<!-- POSTS_START -->')
-          match = re.search(rb'href=["\x27](posts/[a-zA-Z0-9._-]+\.html)["\x27]', marker[2])
-          if not match:
-              raise SystemExit('No Japanese article link after POSTS_START')
-          post = 'trend-ja/' + match[1].decode('ascii')
-          expected = {'trend-ja/index.html': index, post: Path(post).read_bytes()}
+          expected = {'index.html': Path('index.html').read_bytes()}
           for attempt in range(6):
               pending = []
               for path, body in expected.items():
@@ -80,7 +74,7 @@ jobs:
                   except (OSError, URLError) as exc:
                       pending.append(path + ': ' + str(exc))
               if not pending:
-                  print('Verified Japanese index and ' + base + post)
+                  print('Verified game calendar at ' + base)
                   break
               if attempt == 5:
                   raise SystemExit('Public verification failed: ' + '; '.join(pending))
