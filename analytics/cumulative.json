@@ -33,14 +33,14 @@
       "views": 11
     },
     {
+      "path": "/blog-test-01/nijisanji/index.html",
+      "users": 4,
+      "views": 7
+    },
+    {
       "path": "/blog-test-01/nijisanji/posts/2026-12-28-nijikimi-live-songs.html",
       "users": 4,
       "views": 4
-    },
-    {
-      "path": "/blog-test-01/nijisanji/index.html",
-      "users": 3,
-      "views": 6
     },
     {
       "path": "/blog-test-01/nijisanji/posts/2026-12-28-jpen-silhouette.html",
@@ -883,6 +883,11 @@
       "views": 1
     },
     {
+      "path": "/blog-test-01/trend-en/posts/2026-12-27-1710-meitantei-tsuda.html",
+      "users": 1,
+      "views": 1
+    },
+    {
       "path": "/blog-test-01/trend-ja/posts/2026-12-04-2202.html",
       "users": 1,
       "views": 1
@@ -1399,5 +1404,5 @@
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2027-01-02T00:02:07.863Z"
+  "checkedAt": "2027-01-02T01:11:16.106Z"
 }
