@@ -1193,6 +1193,11 @@
       "views": 1
     },
     {
+      "path": "/blog-test-01/trend-ja/posts/2026-12-12-1210-vivant-event.html",
+      "users": 1,
+      "views": 1
+    },
+    {
       "path": "/blog-test-01/trend-ja/posts/2026-12-12-1710-chateraise-xmas.html",
       "users": 1,
       "views": 1
@@ -1419,5 +1424,5 @@
     }
   ],
   "note": "Users per page are not additive",
-  "checkedAt": "2027-01-02T08:00:10.592Z"
+  "checkedAt": "2027-01-02T08:53:26.770Z"
 }
