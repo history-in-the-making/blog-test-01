@@ -61,7 +61,7 @@ jobs:
 
           import os
           base = os.environ['PAGES_URL'].rstrip('/') + '/'
-          expected = {'index.html': Path('index.html').read_bytes()}
+          expected = {path: Path(path).read_bytes() for path in ('index.html', 'game-choice/index.html', 'reward-planner/index.html', 'game-lookup/index.html') if Path(path).is_file()}
           for attempt in range(6):
               pending = []
               for path, body in expected.items():

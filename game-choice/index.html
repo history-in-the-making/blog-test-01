@@ -1,0 +1,83 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ゲーム購入判定｜機種・DLC・セーブ引継ぎ | みおのゲーム情報</title><meta name="description" content="PS4・PS5のゲーム購入前に、所持版・DLC・遊び方から買い足す商品、協力プレイ条件、セーブデータ移行を一緒に確認する判定ツール。"><link rel="canonical" href="https://history-in-the-making.github.io/blog-test-01/game-choice/"><style>
+:root{color-scheme:light;--ink:#15243a;--muted:#586a81;--blue:#2148a6;--line:#d8e1ec;--bg:#f5f7fa}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN",sans-serif;line-height:1.65}a{color:var(--blue);text-underline-offset:.2em}header{background:#16294b;color:#fff;padding:24px 18px 30px}header p{margin:4px 0 10px;color:#d2ddf3}header h1{font-size:clamp(28px,6vw,44px);margin:10px 0;line-height:1.2}header a{color:white}.wrap{max-width:960px;margin:auto}.eyebrow{font-size:12px;font-weight:800;letter-spacing:.12em;color:#b7cef0}.intro{max-width:750px;font-size:16px}main{padding:20px 16px 48px}section{margin:18px 0 32px}h2{font-size:22px}h3{font-size:17px;margin:0 0 10px}.panel,.result,.game{background:white;border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 4px 16px #173a5910}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.field{display:grid;gap:7px;align-content:start}.field label{font-weight:700;font-size:14px}.field select,.field input{width:100%;font:inherit;font-size:16px;color:var(--ink);border:1px solid #a8b8cf;border-radius:8px;padding:12px;background:#fff;min-height:49px}.field small,.small{color:var(--muted);font-size:13px}.span{grid-column:1/-1}.result{border-top:5px solid var(--blue);margin-top:16px}.status{display:inline-block;border-radius:99px;padding:5px 12px;font-size:13px;font-weight:700;background:#e0f1e9;color:#14563a}.status.check{background:#fff1ca;color:#785100}.status.stop{background:#fee6e6;color:#9a1818}.result h2{margin:12px 0}.result dl{display:grid;gap:12px;margin:10px 0}.result dt{font-weight:800;font-size:13px;color:var(--muted)}.result dd{margin:0 0 8px}.sources{font-size:13px}.result details{margin-top:16px}.compare{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.badge{font-size:12px;color:var(--blue);font-weight:700}.game p{margin:8px 0;font-size:14px}.game ul{padding-left:20px;font-size:14px}.boxnote{background:#edf2fd;border-left:4px solid #3970ca;padding:14px 16px;border-radius:8px}.deal-total{font-size:23px;font-weight:800;color:var(--blue);margin:10px 0}.source-list{font-size:13px}.price-grid{margin-top:10px}.mark{font-weight:bold}footer{border-top:1px solid var(--line);padding:20px 16px;font-size:14px;color:var(--muted)}[hidden]{display:none!important}@media(max-width:650px){.grid,.compare{grid-template-columns:1fr}.span{grid-column:auto}.panel,.result,.game{padding:17px}main{padding:14px 12px 32px}}button{font:inherit;cursor:pointer;background:#fff;border:1px solid var(--line);color:var(--blue);padding:10px 16px;border-radius:9px;font-weight:700}.reset{margin-top:12px}
+</style><script async src="https://www.googletagmanager.com/gtag/js?id=G-0M0J0VCP1P"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-0M0J0VCP1P',{send_page_view:false});gtag('set','user_properties',{site_name:'game_choice'});gtag('event','page_view',{page_title:'SITE_game_choice'});</script></head><body><header><div class="wrap"><a href="/blog-test-01/">← ゲーム発売・セール情報</a><div class="eyebrow">ゲーム購入判定 · PS4 / PS5</div><h1>買う前に、必要なものを整理。</h1><p class="intro">機種、すでに持っている版、遊びたい内容を選ぶだけ。DLCの買い直し、2人プレイ条件、セーブ移行の落とし穴を確認できます。</p><p>公式情報照合：2027年1月2日 ／ 対象3作品</p></div></header>
+<main class="wrap"><section aria-labelledby="choose"><h2 id="choose">あなたの条件を入力</h2><form id="form" class="panel"><div class="grid">
+<div class="field span"><label for="game">1. ゲーム</label><select id="game"><option value="outward">Outward</option><option value="rise">モンスターハンターライズ</option><option value="itt">It Takes Two</option></select></div>
+<div class="field"><label for="target">2. 遊ぶ機種</label><select id="target"><option value="ps4">PS4</option><option value="ps5">PS5</option></select></div>
+<div class="field"><label for="own">3. 所持している版</label><select id="own"></select><small>日本向けPS版・同一アカウントの権利を前提。</small></div>
+<div class="field"><label for="goal">4. 遊びたい内容</label><select id="goal"></select></div>
+<div class="field"><label for="play">5. 遊び方</label><select id="play"><option value="solo">1人で遊ぶ</option><option value="local">同じ本体で2人</option><option value="online">オンライン協力</option></select></div>
+<div class="field" id="friend-field" hidden><label for="friend">相手の機種</label><select id="friend"><option value="ps4">PS4</option><option value="ps5">PS5</option><option value="other">その他／わからない</option></select></div>
+<div class="field"><label for="save">6. 旧セーブを引き継ぎたい？</label><select id="save"><option value="no">新規開始でOK</option><option value="yes">引継ぎが必要</option></select></div></div><button type="reset" class="reset">条件をリセット</button></form>
+<div class="result" aria-live="polite" aria-atomic="true" id="result"><span class="status" id="status">判定</span><h2 id="title">購入条件</h2><dl><div><dt>必要な商品・権利</dt><dd id="buy"></dd></div><div><dt>希望の遊び方</dt><dd id="playResult"></dd></div><div><dt>セーブデータ</dt><dd id="saveResult"></dd></div></dl><ul id="notes"></ul><p id="source" class="sources"></p></div><noscript><p class="boxnote">判定にはJavaScriptが必要です。下の比較表はJavaScriptなしでもご覧いただけます。</p></noscript></section>
+<section><h2>追加費用のメモ計算</h2><div class="panel"><p class="small">上の判定で必要な本編・DLC・オンライン会費の値段をストア等で確認し、必要なものだけ入力。価格はリアルタイム取得していません。</p><div class="grid price-grid"><div class="field"><label for="price1">本編・セット価格（円）</label><input type="number" min="0" step="1" inputmode="numeric" id="price1" value="0"></div><div class="field"><label for="price2">追加DLC合計（円）</label><input type="number" min="0" step="1" inputmode="numeric" id="price2" value="0"></div><div class="field"><label for="price3">別途必要なオンライン会費など（円）</label><input type="number" min="0" step="1" inputmode="numeric" id="price3" value="0"></div></div><p class="small">入力値合計（実際の販売価格ではありません）</p><p class="deal-total" id="total" aria-live="polite">0円</p></div></section>
+<section><h2>3作品の違いをざっくり比較</h2><div class="compare">
+<article class="game"><span class="badge">旧版と完全版を判別</span><h3>Outward</h3><p><strong>最重要：</strong>PS StoreにPS4・PS5と表示されても、PS4で遊ぶのは通常版のアドベンチャーセット。完全版の仕様はPS5。</p><ul><li>ローカル分割・オンライン協力：2人</li><li>PS5完全版には両DLCを統合</li><li>旧版から完全版にセーブ移行不可</li></ul><p class="source-list"><a href='https://playersupport.plaion.com/en/support/solutions/articles/10000012084-outward-definitive-edition-upgrade-faq'>PLAION公式FAQ（英語）</a> · <a href='https://store.playstation.com/ja-jp/product/JP0108-PPSA06215_00-OUTWARDDEFJP0000'>PS Store：完全版・アドベンチャーセット</a> · <a href='https://store.playstation.com/ja-jp/product/JP0108-CUSA25117_00-4250399664310682'>PS Store：通常版</a></p></article>
+<article class="game"><span class="badge">DLC買い直しに注意</span><h3>モンスターハンターライズ</h3><p><strong>最重要：</strong>本編を購入済みならサンブレイクのみで足りる。新要素を遊ぶには本編の進行条件あり。</p><ul><li>PS4→PS5のセーブ移行可</li><li>PS4・PS5間オンライン4人</li><li>PS版と他ハードはオンライン不可</li></ul><p class="source-list"><a href='https://store.playstation.com/ja-jp/product/JP0102-PPSA08036_00-FULLGAME00000001'>PS Store：本編</a> · <a href='https://store.playstation.com/ja-jp/product/JP0102-PPSA08036_00-MASSIVEEXPANSION'>PS Store：サンブレイク</a> · <a href='https://store.playstation.com/ja-jp/product/JP0102-PPSA08036_00-SBSET00000000000'>PS Store：セット</a> · <a href='https://www.capcom.co.jp/support/faq/platform_ps5_monsterhunter_rise_0260146.html'>カプコン：機種差</a> · <a href='https://game.capcom.com/manual/Multi-Platform/ja/ps5/page/13/1'>公式マニュアル：マルチ</a> · <a href='https://www.capcom.co.jp/support/faq/platform_ps5_rise-sunbreak_0261403.html'>カプコン：DLC未所持のデータ</a></p></article>
+<article class="game"><span class="badge">2本買う必要なし</span><h3>It Takes Two</h3><p><strong>最重要：</strong>2人協力専用。無料フレンドパスで、相手が製品版を買わずに遊べる。</p><ul><li>PS4/PS5のダウンロード版を同時に取得</li><li>同じ本体で協力プレイ可</li><li>オンラインでは両者にPS Plusが必要</li></ul><p class="source-list"><a href='https://help.ea.com/ja/articles/it-takes-two/it-takes-two/how-to-play/'>EA公式ヘルプ：フレンドパス</a> · <a href='https://store.playstation.com/ja-jp/product/UP0006-PPSA02342_00-ITTAKESTWORETAIL/'>PS Store：PS4＆PS5製品版</a> · <a href='https://www.ea.com/ja/games/it-takes-two/it-takes-two/features'>EA：プレイ機能</a> · <a href='https://www.ea.com/ja/games/it-takes-two/it-takes-two/news/how-to-get-friends-pass-on-playstation'>EA：PS4/PS5フレンドパス</a></p></article></div></section>
+<section><h2>判定の前提と限界</h2><p class="boxnote">公式ストア・メーカーFAQの内容を、同じ条件で比較できる独自の判定ルールに変換しています。日本向けPS4/PS5を対象とし、他機種・中古ディスクや別アカウントの個別ライセンス・メンバーシップ・地域差は対象外です。公式の記載が確認できない組合せは購入可能と断定しません。値段は販売時点の公式ストアで確認してください。操作内容はページ内だけで処理します。</p></section></main><footer><div class="wrap"><a href="/blog-test-01/">ゲーム発売・セール情報へ</a> ｜ <a href="/privacy.html">プライバシーポリシー</a><p>非公式の比較・購入補助ツール。ゲームの権利は各権利者に帰属します。</p></div></footer>
+<script>
+// GAME_CHOICE_DATA_START
+const games={"outward":{"title":"Outward","source":"<a href='https://playersupport.plaion.com/en/support/solutions/articles/10000012084-outward-definitive-edition-upgrade-faq'>PLAION公式FAQ（英語）</a> · <a href='https://store.playstation.com/ja-jp/product/JP0108-PPSA06215_00-OUTWARDDEFJP0000'>PS Store：完全版・アドベンチャーセット</a> · <a href='https://store.playstation.com/ja-jp/product/JP0108-CUSA25117_00-4250399664310682'>PS Store：通常版</a>","own":[["none","未購入"],["base","通常版本編のみ"],["soro","通常版＋ソロボレアンズ"],["three","通常版＋スリーブラザーズ"],["both","通常版＋両DLC／アドベンチャーセット"],["de","PS StoreのDefinitive Edition製品"]],"goals":[["normal","通常版で遊ぶ"],["all","両DLCを含めて遊ぶ"],["def","Definitive Editionを遊ぶ"]]},"rise":{"title":"モンスターハンターライズ","source":"<a href='https://store.playstation.com/ja-jp/product/JP0102-PPSA08036_00-FULLGAME00000001'>PS Store：本編</a> · <a href='https://store.playstation.com/ja-jp/product/JP0102-PPSA08036_00-MASSIVEEXPANSION'>PS Store：サンブレイク</a> · <a href='https://store.playstation.com/ja-jp/product/JP0102-PPSA08036_00-SBSET00000000000'>PS Store：セット</a> · <a href='https://www.capcom.co.jp/support/faq/platform_ps5_monsterhunter_rise_0260146.html'>カプコン：機種差</a> · <a href='https://game.capcom.com/manual/Multi-Platform/ja/ps5/page/13/1'>公式マニュアル：マルチ</a> · <a href='https://www.capcom.co.jp/support/faq/platform_ps5_rise-sunbreak_0261403.html'>カプコン：DLC未所持のデータ</a>","own":[["none","未購入"],["base","PS Store版 本編のみ"],["all","PS Store版 本編＋サンブレイク"]],"goals":[["normal","本編で遊ぶ"],["all","サンブレイクまで遊ぶ"]]},"itt":{"title":"It Takes Two","source":"<a href='https://help.ea.com/ja/articles/it-takes-two/it-takes-two/how-to-play/'>EA公式ヘルプ：フレンドパス</a> · <a href='https://store.playstation.com/ja-jp/product/UP0006-PPSA02342_00-ITTAKESTWORETAIL/'>PS Store：PS4＆PS5製品版</a> · <a href='https://www.ea.com/ja/games/it-takes-two/it-takes-two/features'>EA：プレイ機能</a> · <a href='https://www.ea.com/ja/games/it-takes-two/it-takes-two/news/how-to-get-friends-pass-on-playstation'>EA：PS4/PS5フレンドパス</a>","own":[["none","どちらも未購入"],["self","自分がPS Store製品版を所持"],["friend","相手がPS Store製品版を所持"]],"goals":[["normal","全編をプレイ"],["trial","最初のチャプターを試す"]]}};
+// GAME_CHOICE_DATA_END
+// GAME_CHOICE_RULES_START
+function judge(game,target,own,goal,play,friend,save){
+ let buy="",state="ok",playNote="",saveNote="",notes=[];
+ if(game==="outward"){
+  if(target==="ps4"&&goal==="def"){state="stop";buy="PS4ではDefinitive Editionの新仕様を遊べません。PS5が必要。PS4用のアドベンチャーセットは別内容です。";}
+  else if(target==="ps5"&&goal==="def"){
+   if(["three","both","de"].includes(own)){buy="追加購入なしの対象です。購入済み製品・同一PSNアカウントと、必要ならディスクを確認してアップグレード。";notes.push("無料資格の条件に合致。実際のライブラリ表示と受取方法を確認してください。");}
+   else if(own==="base"||own==="soro"){buy="スリーブラザーズを追加購入すると無料アップグレード資格の対象。完全版のセット価格と比べてください。";}
+   else buy="PS StoreのDefinitive Edition製品（PS4アドベンチャーセットも含む）。";
+  } else if(goal==="all"){
+   if(["both","de"].includes(own))buy="通常版の両DLCは取得済み。追加購入なし。";
+   else if(own==="three")buy="ソロボレアンズを追加（またはPS5で完全版に移行）。";
+   else if(own==="soro")buy="スリーブラザーズを追加。";
+   else if(own==="base")buy="両DLCの購入、または両方を含むセットを比較。";
+   else buy="アドベンチャーセット（通常版＋両DLC）または両方の版を含むPS Store製品。";
+  } else if(own==="none")buy="通常版本編。ただし両DLCも必要ならアドベンチャーセットを比較。";
+  else buy="通常版本編は取得済み。追加購入なし。";
+  if(play==="local")playNote="同じ本体で2人の分割画面協力が可能。各ユーザーのセーブ条件・DLCアクセスは別途確認。";
+  else if(play==="online"){if(friend!==target){state=state==="stop"?state:"check";playNote="異なる機種・版での協力は、この組合せの公式確認が取れません。購入前に同一版で遊べるか確認してください。";}else playNote="オンライン協力2人。PS Plusが必要。同じ版を用意してください。";}
+  else playNote="1人でプレイ可能。";
+  if(save==="yes"&&target==="ps5"&&goal==="def"){state=state==="stop"?state:"check";saveNote="旧通常版→Definitive Editionへのセーブ移行は不可。旧版を起動すれば旧セーブは残ります。続き優先なら旧版。";}
+  else if(save==="yes"){state=state==="stop"?state:"check";saveNote="通常版同士でも本体・アカウント間のセーブ移行手順はここでは未確認。購入前に確認。";}
+  else saveNote="新規開始。旧版→完全版にセーブ移行はできません。";
+ }
+ if(game==="rise"){
+  if(goal==="all"){
+   buy=own==="all"?"本編＋サンブレイク取得済み。追加購入なし。":own==="base"?"追加コンテンツ「サンブレイク」のみで可。セットを買い直す必要なし。":"本編＋サンブレイク セット。単体購入の合計とも比較。";
+   notes.push("サンブレイクの新要素解放には集会所★7「雷神」クリアが必要。");
+  } else buy=own==="none"?"本編のみ購入。":"本編取得済み。追加購入なし。";
+  if(play==="local"){state="stop";playNote="PS4/PS5版は同一画面での協力プレイ不可。オンラインで最大4人。";}
+  else if(play==="online"){if(friend==="other"){state="stop";playNote="PlayStation版は他のハードとのオンライン協力不可。PS4・PS5同士でのみ可能。";}else playNote="PS4・PS5間のオンライン協力は可能（最大4人）。PS Plusが必要。"}
+  else playNote="ソロプレイ可。";
+  saveNote=save==="yes"?(target==="ps5"?"PS4→PS5セーブ移行は可能（カプコン公式）。本体移行のうえゲーム起動時の案内に従う。PS5→PS4は今回未確認。":"PS4内の旧セーブは同じアカウント・本編で扱う。PS5からPS4への逆移行は未確認。"):"新規開始。";
+  notes.push("サンブレイクの物語開始後のセーブは、DLC権利を失うと本編だけではロードできません。");
+ }
+ if(game==="itt"){
+  if(play==="solo"){state="stop";playNote="協力プレイ専用のためソロでは遊べません。2人でプレイしてください。";}
+  else if(play==="local"){
+   playNote="同じ本体・画面で2人プレイできます。製品版は使う本体で1本。";
+  } else {
+   if(friend==="other"){state="check";playNote="PS以外との対応は版やアップデートで変わるため、今回の判定対象外。EA公式の最新対応を確認してください。";}
+   else playNote="PS4/PS5でのオンライン招待には両プレイヤーのPS Plusと、未購入側のフレンドパスが必要。";
+  }
+  if(goal==="trial")buy="製品版なしでもフレンドパスで最初のチャプターを体験可能。";
+  else if(own==="none")buy="製品版を2人のどちらか一方が購入。オンラインでは未購入側が無料フレンドパスを入手。";
+  else if(own==="friend"&&play==="local"){state=state==="stop"?state:"check";buy="相手の製品版を利用可能な本体・アカウントでプレイ。自分の本体で使えるかライセンスを確認。";}
+  else buy="製品版の追加購入は不要。相手が未購入ならオンラインでフレンドパスを入手。";
+  saveNote=save==="yes"?"PS4・PS5のセーブ移行やフレンドパス側のデータについては今回未確認。公式サポートで要確認。":"新規開始。";
+  if(save==="yes"&&state==="ok")state="check";
+  notes.push("PS Storeの製品版にはPS4版とPS5版の両方が含まれます。");
+ }
+ if(state==="stop")notes.unshift("現在の条件では目的を達成できません。購入は条件を変えてから検討してください。");
+ return {buy,state,playNote,saveNote,notes}
+}
+// GAME_CHOICE_RULES_END
+const el=id=>document.getElementById(id);
+function options(key,items){const select=el(key);select.replaceChildren(...items.map(([value,name])=>{const o=document.createElement("option");o.value=value;o.textContent=name;return o;}));}
+function updateGame(){const g=games[el("game").value];options("own",g.own);options("goal",g.goals);render();}
+function render(){const game=el("game").value,g=games[game];const target=el("target").value,own=el("own").value,goal=el("goal").value,play=el("play").value,friend=el("friend").value,save=el("save").value;el("friend-field").hidden=play!=="online";const r=judge(game,target,own,goal,play,friend,save);el("status").className="status "+r.state;el("status").textContent=({ok:"条件整理済み",check:"購入前に追加確認",stop:"希望条件に不一致"})[r.state];el("title").textContent=g.title+" ／ "+target.toUpperCase();el("buy").textContent=r.buy;el("playResult").textContent=r.playNote;el("saveResult").textContent=r.saveNote;el("notes").replaceChildren(...r.notes.map(n=>{const li=document.createElement("li");li.textContent=n;return li;}));el("source").innerHTML="公式根拠："+g.source;}
+function tally(){const vals=["price1","price2","price3"].map(id=>el(id).valueAsNumber);el("total").textContent=vals.some(v=>!Number.isFinite(v)||v<0||!Number.isInteger(v))?"0以上の整数を入力してください":(vals.reduce((a,b)=>a+b,0)).toLocaleString("ja-JP")+"円";}
+el("game").addEventListener("change",updateGame);["target","own","goal","play","friend","save"].forEach(id=>el(id).addEventListener("change",render));el("form").addEventListener("reset",()=>setTimeout(updateGame,0));["price1","price2","price3"].forEach(id=>el(id).addEventListener("input",tally));updateGame();tally();</script></body></html>

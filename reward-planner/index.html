@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ソシャゲ報酬プランナー｜今から取れる無料報酬・受取期限を逆算</title>
+<meta name="description" content="FGO・ヘブンバーンズレッドの無料ガチャ、ログインボーナスの残り回数を日本時間で計算。受取済み回数を管理して取り逃しを防ぐ非公式ツール。">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://history-in-the-making.github.io/blog-test-01/reward-planner/">
+<style>
+:root { --paper:#f2f5f9; --ink:#18243b; --sub:#58667e; --line:#dce3ed; --accent:#275b9f; --hero:#203b62; --green:#06745c; --orange:#a4560b; --red:#a82929 }
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 system-ui,-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",sans-serif}
+.wrap{max-width:1040px;margin:auto;padding:0 18px}
+header{background:linear-gradient(120deg,#182e4b,#2b5f92);color:white;padding:30px 0 24px}
+header h1{font-size:clamp(27px,5vw,43px);line-height:1.3;margin:8px 0}
+header p{margin:8px 0;color:#e6effd}
+.eyebrow{letter-spacing:.08em;font-size:13px;font-weight:700}
+nav a{color:#b9dfff}
+main{padding-top:22px!important;padding-bottom:32px!important}
+.clock{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 15px;font-weight:600}
+.clock time{font-size:1.15rem;font-variant-numeric:tabular-nums}
+.controls,.note-box,.card{background:#fff;border:1px solid var(--line);border-radius:14px}
+.controls{padding:14px 17px;margin-bottom:18px;display:flex;gap:18px;flex-wrap:wrap;align-items:center}
+fieldset{border:0;margin:0;padding:0}
+legend{font-weight:700;margin-bottom:5px}
+label{cursor:pointer}
+.filter-group{display:flex;gap:16px;flex-wrap:wrap}
+input[type=checkbox],input[type=radio]{accent-color:var(--accent);height:18px;width:18px;vertical-align:middle;margin:0 5px 0 0}
+input[type=number]{font:inherit;width:75px;border:1px solid #aab9cc;border-radius:7px;padding:6px 9px;min-height:42px}
+button{font:inherit;font-weight:700;padding:10px 14px;border-radius:9px;border:1px solid #acc1d9;background:#edf4fd;color:#224f81;cursor:pointer;min-height:42px}
+button:active{transform:translateY(1px)}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #ffb748;outline-offset:3px}
+.privacy-label{font-size:13px;color:var(--sub);margin:0}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.card{padding:17px 18px;min-width:0;box-shadow:0 2px 8px #20334d06;display:flex;flex-direction:column}
+.card-top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.game-label{font-size:13px;font-weight:700;color:var(--accent)}
+.state{font-size:12px;font-weight:700;border-radius:999px;padding:3px 10px;background:#e2f4ee;color:var(--green)}
+.state.warn{background:#fff1db;color:var(--orange)}
+.state.expired{background:#f1e9ec;color:var(--red)}
+.state.upcoming{background:#e8eefb;color:#3c5691}
+.state.done{background:#e9edf1;color:#4e6075}
+h2{font-size:20px;line-height:1.4;margin:8px 0 5px}
+h3{font-size:16px;margin:15px 0 4px}
+.reward{color:var(--accent);font-weight:700;font-size:1.15rem;margin:3px 0}
+.summary{background:#f0f6fd;border-radius:10px;margin:10px 0;padding:10px 13px;line-height:1.5;min-height:72px}
+.summary strong{font-size:1.85rem;letter-spacing:-.02em;color:#234f89;display:inline-block;margin-right:4px}
+.summary .small{font-size:13px;display:block;color:var(--sub)}
+.deadline{margin:0;color:var(--sub);font-size:14px}
+.deadline time{color:var(--ink);font-weight:700;font-variant-numeric:tabular-nums}
+.help{font-size:13px;color:var(--sub);margin:7px 0}
+.last-start{font-size:14px;font-weight:600;margin:6px 0}
+.last-start.bad{color:var(--red)}
+.claim-ctrl{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:8px 0}
+.claim-ctrl .check{display:block;font-size:14px}
+.claimed-caption{color:var(--sub);font-size:13px}
+.source{font-size:13px;color:#275b9f;text-decoration-thickness:1px;text-underline-offset:3px;margin-top:auto;padding-top:10px}
+progress{width:100%;height:10px;accent-color:var(--accent)}
+.day-row{display:flex;gap:4px;flex-wrap:wrap;margin:6px 0 10px}
+.day-dot{width:15px;height:15px;border-radius:3px;border:1px solid #bfcddd;background:white}
+.day-dot.claim{background:#3c7cc3;border-color:#3c7cc3}
+.day-dot.future{background:#e6f3ed;border-color:#a5cbbd}
+.day-dot.missed{background:#f6e5e5;border-color:#e6c6c6}
+.note-box{padding:14px 18px;margin-top:20px}
+.note-box h2{margin:0 0 10px}
+.note-box p,.note-box ul{margin:6px 0}
+.note-box li{margin:4px 0}
+.empty{padding:18px;color:var(--sub);background:#fff;border-radius:10px}
+footer{padding:20px 0 26px;border-top:1px solid var(--line);color:var(--sub);font-size:13px}
+a{color:var(--accent)}
+[hidden]{display:none!important}
+@media(max-width:670px){.cards{grid-template-columns:1fr}.wrap{padding:0 13px}.controls{padding:12px}.card{padding:14px 15px}.clock time{font-size:1rem}header{padding:22px 0}.filter-group{gap:10px}.claim-ctrl{gap:6px}.claim-ctrl button{width:auto}}
+</style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0M0J0VCP1P"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-0M0J0VCP1P',{send_page_view:false});gtag('set','user_properties',{site_name:'reward_planner'});gtag('event','page_view',{page_title:'SITE_reward_planner'});</script></head>
+<body>
+<header><div class="wrap">
+<nav aria-label="関連ページ"><a href="/blog-test-01/">ゲーム発売・セール情報</a></nav>
+<p class="eyebrow">FREE REWARD PLANNER ／ 非公式ツール</p>
+<h1>ソシャゲ報酬プランナー</h1>
+<p>開催期間と毎日の更新時刻を基に、今から取れる無料報酬・必要な日数を逆算。複数のゲームをまとめて管理できます。</p>
+</div></header>
+<main class="wrap">
+<p class="clock">現在の日本時間 <time id="now"></time></p>
+<div class="controls">
+<fieldset><legend>表示するゲーム</legend><div class="filter-group">
+<label><input type="radio" name="game" value="all" checked>すべて</label>
+<label><input type="radio" name="game" value="hbr">ヘブバン</label>
+<label><input type="radio" name="game" value="fgo">FGO</label>
+</div></fieldset>
+<label><input type="checkbox" id="show-finished">受取済み・終了分も表示</label>
+<p class="privacy-label" id="storage-status">受取記録は利用中のブラウザ内だけに保存。ゲームのアカウント連携は不要です。</p>
+</div>
+<p class="help">期限の近い順で表示。開催中のものでも、実際の獲得にはゲーム内での操作・条件達成が必要です。</p>
+<div class="cards" id="cards"></div>
+<p class="empty" id="empty" hidden>表示条件に一致する報酬はありません。「受取済み・終了分も表示」を切り替えると履歴も確認できます。</p>
+<noscript><p class="note-box">JavaScriptが無効のため自動計算と保存ができません。<a href="https://news.fate-go.jp/2027/01/newyear2027_cp/">FGO公式</a>・<a href="https://steamcommunity.com/app/1973710/announcements/?l=japanese">ヘブバン公式</a>で期限をご確認ください。</p></noscript>
+<div class="note-box">
+<h2>計算方法と掲載範囲</h2>
+<ul>
+<li>ログイン日数は日付の0時ではなく、各報酬の更新時刻（掲載の毎日型は午前4時）を基準に計算。終了時刻は公式の「3:59まで」なら翌4:00を境界にしています。</li>
+<li>「最遅開始」は、残りの必要回数を以降毎日達成する前提で逆算。取り戻せない過去の回は含めません。「今日分」のチェックは午前4時で自動的に日替わりします。</li>
+<li>取得済み回数は自己申告。ボーナス召喚、ゲーム内の進捗、チケット使用状況は自動確認できません。未確認の使用期限や報酬量は補わず、公式情報が確認できた期間のみ扱います。</li>
+<li>掲載範囲：現在はFGO・ヘブンバーンズレッドの2027年正月期の選定した無料報酬です。全イベントの網羅ではありません。予告の変更は公式を優先してください。</li>
+</ul>
+<p>データ確認日：2027/01/02（JST）。掲載した情報源へのリンクを各カードに用意しています。これは公式ゲーム会社のサービスではありません。</p>
+<button id="clear" type="button">受取記録をリセット</button>
+</div>
+</main>
+<footer><div class="wrap"><a href="/blog-test-01/">ゲーム速報へ戻る</a> ・ <a href="/">みおのゲーム情報</a> ・ <a href="/privacy.html">プライバシーポリシー</a><p>ゲーム名・名称は各権利者に帰属。独立した無料の計算ツールです。</p></div></footer>
+<script>
+"use strict";
+const DAY = 86400000;
+const HBR="https://steamcommunity.com/app/1973710/announcements/?l=japanese";
+const FGO="https://news.fate-go.jp/2027/01/newyear2027_cp/";
+// REWARD_EVENTS_START: stable ID per event; start/end use JST ISO 8601, end exclusive.
+const evs=[
+{id:"fgo-crystal-2027",game:"fgo",title:"正月2日目ログインボーナス",kind:"once",start:"2027-01-02T04:00:00+09:00",end:"2027-01-03T04:00:00+09:00",reward:"伝承結晶1個＋1,000万QP",how:"対象期間内にログイン。新規マスターは冬木 第3節 進行度1をクリア。",redemption:"ログインで配布。ボックス内の保持期限はこの告知では未確認。",source:FGO},
+{id:"fgo-grail-2027",game:"fgo",title:"正月3日目ログインボーナス",kind:"once",start:"2027-01-03T04:00:00+09:00",end:"2027-01-04T04:00:00+09:00",reward:"聖杯1個",how:"1/3 4:00からの期間内にログイン。新規マスターは冬木 第3節 進行度1をクリア。",redemption:"ログインで配布。ボックス内の保持期限はこの告知では未確認。",source:FGO},
+{id:"fgo-quartz-2027",game:"fgo",title:"お年玉ログインボーナス",kind:"once",start:"2027-01-01T04:00:00+09:00",end:"2027-01-04T04:00:00+09:00",reward:"聖晶石30個",how:"期間中1回ログインするとプレゼントボックスに送付。新規マスターは冬木 第3節 進行度1をクリア。",redemption:"配布機会の期限を表示。プレゼントボックス内の期限は別途ゲームで確認。",source:FGO},
+{id:"hbr-bingo-2027",game:"hbr",title:"迎春2027 ビンゴミッション",kind:"mission",start:"2027-01-01T00:00:00+09:00",end:"2027-01-15T11:00:00+09:00",reward:"全達成で最大70連分",how:"ホームのビンゴ全達成で複数種類のガチャチケット。ログインだけでは獲得できません。",redemption:"ミッション開催期限を表示。各チケットの使用期限はゲーム内で確認。",source:HBR},
+{id:"hbr-omikuji-2027",game:"hbr",title:"迎春2027 開運おみくじ",kind:"daily",start:"2027-01-01T04:00:00+09:00",end:"2027-01-18T04:00:00+09:00",cap:10,per:10,unit:"連分",reward:"最大100連分の無料チケット",how:"1日1回ホームでおみくじを引き、無料10連チケットを獲得。最大10日分。",redemption:"表示はおみくじの受取期間。無料チケットを使える期限は公式掲載で未確認のため、ゲーム内で別途確認。",source:HBR},
+{id:"hbr-quartz-2027",game:"hbr",title:"新春！お年玉プレゼント",kind:"once",start:"2027-01-01T00:00:00+09:00",end:"2027-01-19T00:00:00+09:00",reward:"3,000クォーツ",how:"ギフトボックスから受け取る。",redemption:"公式記載のプレゼント開催期限。ボックス内の保持期間は別途確認。",source:HBR},
+{id:"fgo-story-2027",game:"fgo",title:"ストーリー召喚 毎日1回無料",kind:"daily",start:"2027-01-01T04:00:00+09:00",end:"2027-02-01T04:00:00+09:00",cap:31,per:1,unit:"回",bonus:true,reward:"毎日1回（全期間で31日分）",how:"1日1回、ストーリー召喚を実行。10回ごとの+1ボーナスは聖晶石を使う召喚とも合算。",redemption:"当日分は翌4:00で更新。チケット付与ではなく、その召喚を実行できる期限です。",source:FGO},
+{id:"fgo-panel-2027",game:"fgo",title:"お正月特別パネルミッション",kind:"mission",start:"2027-01-01T00:00:00+09:00",end:"2027-01-15T13:00:00+09:00",reward:"呼符5枚・聖晶石6個など",how:"全ミッションで伝承結晶、コマンドコード、記念概念礼装など。パネルが順次開放されます。",claimEnd:"2027-01-22T13:00:00+09:00",redemption:"ミッションの達成期限と報酬の受取期限は別日です。",source:FGO}
+];
+// REWARD_EVENTS_END
+const fmt = ts => new Intl.DateTimeFormat("ja-JP",{timeZone:"Asia/Tokyo",month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).format(new Date(ts));
+const fmtNow = ts => new Intl.DateTimeFormat("ja-JP",{timeZone:"Asia/Tokyo",year:"numeric",month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit",second:"2-digit",hourCycle:"h23"}).format(new Date(ts));
+const start = e => Date.parse(e.start), end = e => Date.parse(e.end);
+const claimEnd = e => e.claimEnd ? Date.parse(e.claimEnd) : end(e);
+const dayKey = (e,now) => Math.floor((now-start(e))/DAY);
+function plan(e, now, claimed, todayClaimed){
+  const totalSlots=Math.round((end(e)-start(e))/DAY);
+  const active=now>=start(e)&&now<end(e);
+  const firstIndex=now<start(e)?0:Math.min(totalSlots,Math.max(0,dayKey(e,now)+(active&&todayClaimed?1:0)));
+  const slots=Math.max(0,totalSlots-firstIndex);
+  const need=Math.max(0,e.cap-claimed);
+  const possible=Math.min(need,slots);
+  return {totalSlots,slots,need,possible,reward:possible*e.per,missed:Math.max(0,need-slots),latest:need?start(e)+(totalSlots-need)*DAY:null};
+}
+let records={}, storageOk=true;
+const KEY="mio-reward-planner:v1";
+try{const raw=JSON.parse(localStorage.getItem(KEY)||"{}");if(raw&&typeof raw==="object"&&!Array.isArray(raw))records=raw;}catch{storageOk=false;}
+function record(e){let x=records[e.id];if(!x||typeof x!=="object")x=records[e.id]={};return x}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(records))}catch{storageOk=false} finally{if(!storageOk)document.querySelector("#storage-status").textContent="このブラウザでは保存できない場合があります。表示中のみ受取記録を利用できます。"}}
+const clamp=(v,min,max)=>Math.min(max,Math.max(min,Math.floor(Number(v)||0)));
+const label=e=>e.game==="hbr"?"ヘブンバーンズレッド":"Fate/Grand Order";
+const cards=document.querySelector("#cards");
+const ui=new Map();
+function make(tag,cls,value){const el=document.createElement(tag);if(cls)el.className=cls;if(value!==undefined)el.textContent=value;return el}
+function deadline(e){const p=make("p","deadline");p.append(e.kind==="daily"?"受取・実行期限：":e.kind==="mission"?"開催期限：":"配布期限：");const t=make("time","",fmt(end(e)-60000)+" JST");t.dateTime=new Date(end(e)-60000).toISOString();p.append(t);return p}
+function makeCard(e){
+  const c=make("article","card"), top=make("div","card-top"), status=make("span","state");
+  top.append(make("span","game-label",label(e)),status);
+  const reward=make("p","reward",e.reward), summary=make("div","summary");
+  c.append(top,make("h2","",e.title),reward,summary,deadline(e));
+  const last=make("p","last-start");
+  if(e.claimEnd){const d=make("p","deadline","報酬受取期限：");const t=make("time","",fmt(claimEnd(e)-60000)+" JST");t.dateTime=new Date(claimEnd(e)-60000).toISOString();d.append(t);c.append(d)}
+  c.append(last,make("p","help",e.how));
+  let totalEl,todayEl,doneEl,progressEl,dotsEl,bonusEl,bonusResult;
+  const r=record(e);
+  if(e.kind==="daily"){
+    const progress=make("progress");progress.max=e.cap;progressEl=progress;
+    const dots=make("div","day-row");dots.setAttribute("aria-hidden","true");dotsEl=dots;
+    const legend=make("p","claimed-caption","青＝受取済み / 緑＝今後取得可能 / 赤＝未取得見込 / 白＝上限達成に不要");
+    c.append(progress,dots,legend);
+    const controls=make("div","claim-ctrl");
+    const totalLabel=make("label","",e.game==="hbr"?"受取済み日数（今日分含む）":"実行済み日数（今日分含む）");
+    totalEl=make("input");totalEl.type="number";totalEl.min="0";totalEl.max=e.cap;totalEl.step="1";totalEl.inputMode="numeric";totalEl.value=clamp(r.count,0,e.cap);
+    totalLabel.append(" ",totalEl," 日");controls.append(totalLabel);
+    const check=make("label","check");todayEl=make("input");todayEl.type="checkbox";check.append(todayEl,"日数欄に今回の4時更新分も含めた");controls.append(check);
+    c.append(controls);
+    totalEl.addEventListener("change",()=>{const max=Math.min(e.cap,Math.max(0,Math.ceil((Math.min(Date.now()+1,end(e))-start(e))/DAY)));r.count=clamp(totalEl.value,0,max);totalEl.value=r.count;if(!r.count)delete r.today;save();render()});
+    todayEl.addEventListener("change",()=>{if(todayEl.checked){r.today=dayKey(e,Date.now());if(!r.count){r.count=1;totalEl.value="1"}}else delete r.today;save();render()});
+    if(e.bonus){
+      const box=make("div","claim-ctrl"), l=make("label","","+1ボーナスの現在の進捗（任意） ");
+      bonusEl=make("input");bonusEl.type="number";bonusEl.min="0";bonusEl.max="9";bonusEl.step="1";bonusEl.inputMode="numeric";bonusEl.placeholder="0〜9";
+      if(r.bonus!==undefined&&r.bonus!=="")bonusEl.value=r.bonus;
+      l.append(bonusEl," / 10");box.append(l);bonusResult=make("p","help","");c.append(box,bonusResult);
+      bonusEl.addEventListener("input",()=>{r.bonus=bonusEl.value===""?"":clamp(bonusEl.value,0,9);save();render()});
+    }
+  } else {
+    const control=make("div","claim-ctrl"), check=make("label");
+    doneEl=make("input");doneEl.type="checkbox";doneEl.checked=!!r.done;
+    check.append(doneEl,e.kind==="mission"?"対象報酬をすべて受取済み":"受取済み");control.append(check);c.append(control);
+    doneEl.addEventListener("change",()=>{r.done=doneEl.checked;save();render()});
+  }
+  c.append(make("p","help",e.redemption));
+  const a=make("a","source",label(e)+" 公式のお知らせ ↗");a.href=e.source;a.target="_blank";a.rel="noopener noreferrer";c.append(a);
+  cards.append(c);ui.set(e.id,{c,status,summary,last,totalEl,todayEl,doneEl,progressEl,dotsEl,bonusEl,bonusResult});
+}
+const countdown=ms=>{if(ms<=0)return "終了";const min=Math.ceil(ms/60000);const d=Math.floor(min/1440),h=Math.floor(min%1440/60),m=min%60;return (d?d+"日 ":"")+(h?h+"時間 ":"")+m+"分"};
+function render(){
+  const now=Date.now();document.querySelector("#now").textContent=fmtNow(now)+" JST";
+  const selected=document.querySelector('[name="game"]:checked').value, show=document.querySelector("#show-finished").checked;let visible=0;
+  const sorted=[...evs].sort((a,b)=>end(a)-end(b));
+  for(const e of sorted){
+    const el=ui.get(e.id), r=record(e);
+    const count=clamp(r.count,0,e.cap||1), expired=now>=claimEnd(e), claimOnly=!!e.claimEnd&&now>=end(e)&&!expired, upcoming=now<start(e), done=e.kind==="daily"?count>=e.cap:!!r.done;
+    el.c.hidden=(selected!=="all"&&selected!==e.game)||(!show&&(expired||done));
+    if(!el.c.hidden)visible++;
+    el.status.className="state "+(done?"done":expired?"expired":upcoming?"upcoming":claimEnd(e)-now<DAY?"warn":"");
+    el.status.textContent=done?"受取済み":expired?"開催終了":upcoming?"開始予定":claimEnd(e)-now<DAY?"24時間以内に終了":claimOnly?"報酬受取期間":"開催中";
+    el.summary.replaceChildren();
+    el.last.className="last-start";
+    if(e.kind==="daily"){
+      const active=!expired&&!upcoming;const today=active&&r.today===dayKey(e,now)&&count>0;
+      el.todayEl.checked=today;el.todayEl.disabled=!active;
+      const p=plan(e,now,count,today);
+      el.progressEl.value=count;
+      el.summary.append(make("strong","",p.reward.toLocaleString("ja-JP")),e.unit+"を今後獲得可能",make("span","small",p.slots+"回分の機会が残っています／達成まであと"+p.need+"日分（今日分の有無を反映）"));
+      if(done)el.last.textContent="設定した上限まで達成しています。";
+      else if(p.missed){el.last.classList.add("bad");el.last.textContent="全期間の上限には"+p.missed+"日分不足。今後毎日操作しても残り"+p.reward+e.unit+"です。";}
+      else if(p.latest!==null)el.last.textContent="最遅開始日："+fmt(p.latest)+" の日次枠（翌4時までに1回目）";
+      el.dotsEl.replaceChildren();for(let i=0;i<e.cap;i++){const dot=make("span","day-dot "+(i<count?"claim":i<count+p.possible?"future":i<count+p.possible+p.missed?"missed":""));el.dotsEl.append(dot)}
+      if(e.bonus){
+        if(r.bonus!==undefined&&r.bonus!==""){
+          const b=Math.floor((clamp(r.bonus,0,9)+p.possible)/10);el.bonusResult.textContent="有料召喚を追加しない場合：+1ボーナス "+b+"回、合計"+(p.possible+b)+"回の見込み。";
+        }else el.bonusResult.textContent="無料分の回数を集計。+1ボーナス込みの試算には現在のカウントを入力してください。";
+      }
+    }else{
+      el.summary.append(make("strong","",done?"完了":expired?"終了":upcoming?"開始前":countdown((claimOnly?claimEnd(e):end(e))-now)),make("span","small",done?"受取済みとして記録":expired?"終了したイベントです":upcoming?fmt(start(e))+" JST から":claimOnly?"報酬受取期限まで":"未受取の場合の残り時間"));
+      el.last.textContent=upcoming?"開始："+fmt(start(e))+" JST":claimOnly?"ミッションの新規達成は終了。既達成分の報酬のみ受取可能。":e.kind==="mission"?"終了直前に着手しても全報酬を得られる保証はありません。":"";
+    }
+  }
+  document.querySelector("#empty").hidden=visible>0;
+}
+[...evs].sort((a,b)=>end(a)-end(b)).forEach(makeCard);
+document.querySelectorAll('[name="game"],#show-finished').forEach(x=>x.addEventListener("change",render));
+document.querySelector("#clear").addEventListener("click",()=>{if(!confirm("このブラウザに保存した受取記録をすべて削除しますか？"))return;for(const k in records)delete records[k];save();location.reload()});
+if(!storageOk)document.querySelector("#storage-status").textContent="このブラウザでは保存機能を使用できません。";
+render();setInterval(render,30000);
+</script>
+</body></html>
